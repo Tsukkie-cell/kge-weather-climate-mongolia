@@ -1,0 +1,30 @@
+@prefix rr:  <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:  <http://semweb.mmlab.be/ns/ql#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix et:  <http://knowdive.disi.unitn.it/etype#> .
+@prefix map: <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/mapping/> .
+# LivestockStatistic: the rows of LivestockStatistic_GID-KGE24-07-0007.csv
+map:LivestockStatistic a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "LivestockStatistic_GID-KGE24-07-0007.csv" ;
+                        rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/{has_identifier_GID-38423}" ;
+                    rr:class et:LivestockStatistic_GID-KGE24-07-0007 ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_identifier_GID-38423 ;
+                            rr:objectMap [ rml:reference "has_identifier_GID-38423" ; rr:datatype xsd:string ] ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_calendar_year_GID-73242 ;
+                            rr:objectMap [ rml:reference "has_calendar_year_GID-73242" ; rr:datatype xsd:int ] ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_kind_of_livestock_GID-KGE24-07-0013 ;
+                            rr:objectMap [ rml:reference "has_kind_of_livestock_GID-KGE24-07-0013" ; rr:datatype xsd:string ] ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_head_count_GID-KGE24-07-0014 ;
+                            rr:objectMap [ rml:reference "has_head_count_GID-KGE24-07-0014" ; rr:datatype xsd:int ] ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_loss_of_adult_animals_GID-KGE24-07-0015 ;
+                            rr:objectMap [ rml:reference "has_loss_of_adult_animals_GID-KGE24-07-0015" ; rr:datatype xsd:int ] ] .
+
+# AdministrativeUnit --has_report_GID-97244--> LivestockStatistic (the column has_report_GID-97244 holds the AdministrativeUnit)
+map:LivestockStatistic_has_report_GID-97244 a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "LivestockStatistic_GID-KGE24-07-0007.csv" ;
+                        rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/{has_report_GID-97244}" ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_report_GID-97244 ;
+                            rr:objectMap [ rr:template "http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/{has_identifier_GID-38423}" ; rr:termType rr:IRI ] ] .

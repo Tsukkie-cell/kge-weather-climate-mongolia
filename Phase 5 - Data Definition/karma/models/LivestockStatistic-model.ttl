@@ -1,0 +1,750 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1ka08qd64x1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "LivestockStatistic_GID-KGE24-07-0007.csv" ;
+	km-dev:modelPublicationTime "1797453067460"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"has_identifier_GID-38423\"}],[{\"columnName\":\"has_calendar_year_GID-73242\"}],[{\"columnName\":\"has_head_count_GID-KGE24-07-0014\"}],[{\"columnName\":\"has_loss_of_adult_animals_GID-KGE24-07-0015\"}],[{\"columnName\":\"has_report_GID-97244\"}],[{\"columnName\":\"has_kind_of_livestock_GID-KGE24-07-0013\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"has_identifier_GID-38423\"}],[{\"columnName\":\"has_calendar_year_GID-73242\"}],[{\"columnName\":\"has_head_count_GID-KGE24-07-0014\"}],[{\"columnName\":\"has_loss_of_adult_animals_GID-KGE24-07-0015\"}],[{\"columnName\":\"has_report_GID-97244\"}],[{\"columnName\":\"has_identifier_value\"}],[{\"columnName\":\"has_kind_of_livestock_GID-KGE24-07-0013\"}]]" ;
+	km-dev:hasModelLabel "LivestockStatistic_GID-KGE24-07-0007.csv" ;
+	km-dev:hasBaseURI "http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"\",
+                    \"hasBaseURI\": false,
+                    \"prefix\": \"wcm\",
+                    \"hasPrefix\": true,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"\",
+                    \"hasBaseURI\": true,
+                    \"baseURI\": \"http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/\",
+                    \"hasPrefix\": false,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_identifier_GID-38423\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"has_identifier_value\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return getValue(\\\"has_identifier_GID-38423\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-38423\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_value\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_identifier_GID-38423\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-00071\"
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-38423\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-38423\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_identifier_value\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-00071\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423\",
+                    \"DomainLabel\": \"LivestockStatistic_GID-KGE24-07-00071\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_value\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_value\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_calendar_year_GID-73242\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-00071\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_calendar_year_GID-73242\",
+                    \"DomainLabel\": \"LivestockStatistic_GID-KGE24-07-00071\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:int\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_calendar_year_GID-73242\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_calendar_year_GID-73242\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_kind_of_livestock_GID-KGE24-07-0013\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-00071\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_kind_of_livestock_GID-KGE24-07-0013\",
+                    \"DomainLabel\": \"LivestockStatistic_GID-KGE24-07-00071\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_kind_of_livestock_GID-KGE24-07-0013\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_kind_of_livestock_GID-KGE24-07-0013\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_head_count_GID-KGE24-07-0014\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-00071\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_head_count_GID-KGE24-07-0014\",
+                    \"DomainLabel\": \"LivestockStatistic_GID-KGE24-07-00071\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:int\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_head_count_GID-KGE24-07-0014\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_head_count_GID-KGE24-07-0014\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_loss_of_adult_animals_GID-KGE24-07-0015\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-00071\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_loss_of_adult_animals_GID-KGE24-07-0015\",
+                    \"DomainLabel\": \"LivestockStatistic_GID-KGE24-07-00071\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:int\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_loss_of_adult_animals_GID-KGE24-07-0015\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_loss_of_adult_animals_GID-KGE24-07-0015\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_report_GID-97244\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-450091\"
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_report_GID-97244\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_report_GID-97244\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-00071\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_report_GID-97244\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007\",
+                    \"isProvenance\": false,
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-450091\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_e0b1d925-74f9-4c7a-867f-f37348ebd66f a rr:TriplesMap .
+
+_:node1ka08qd64x1 km-dev:hasTriplesMap km-dev:TriplesMap_e0b1d925-74f9-4c7a-867f-f37348ebd66f .
+
+km-dev:TriplesMap_e0b1d925-74f9-4c7a-867f-f37348ebd66f km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x2 rr:tableName "LivestockStatistic_GID-KGE24-07-0007.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasLogicalTable _:node1ka08qd64x2 .
+
+km-dev:TriplesMap_e0b1d925-74f9-4c7a-867f-f37348ebd66f rr:logicalTable _:node1ka08qd64x2 ;
+	rr:subjectMap _:node1ka08qd64x3 .
+
+_:node1ka08qd64x1 km-dev:hasSubjectMap _:node1ka08qd64x3 .
+
+_:node1ka08qd64x3 km-dev:isPartOfMapping _:node1ka08qd64x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-450091" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> ;
+	rr:template "{has_report_GID-97244}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_b4541e05-0dc8-4b60-bd3c-d2a05414aa3c rr:predicate <http://knowdive.disi.unitn.it/etype#has_report_GID-97244> .
+
+km-dev:RefObjectMap_e575392c-b1c9-4ba8-8214-26769ac855b7 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_5f154f2b-f2ea-48e6-8fee-6a4351f3241d ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasObjectMap km-dev:RefObjectMap_e575392c-b1c9-4ba8-8214-26769ac855b7 .
+
+km-dev:PredicateObjectMap_b4541e05-0dc8-4b60-bd3c-d2a05414aa3c rr:objectMap km-dev:RefObjectMap_e575392c-b1c9-4ba8-8214-26769ac855b7 .
+
+km-dev:TriplesMap_e0b1d925-74f9-4c7a-867f-f37348ebd66f rr:predicateObjectMap km-dev:PredicateObjectMap_b4541e05-0dc8-4b60-bd3c-d2a05414aa3c .
+
+km-dev:PredicateObjectMap_b4541e05-0dc8-4b60-bd3c-d2a05414aa3c a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_b4541e05-0dc8-4b60-bd3c-d2a05414aa3c .
+
+km-dev:TriplesMap_5f154f2b-f2ea-48e6-8fee-6a4351f3241d a rr:TriplesMap .
+
+_:node1ka08qd64x1 km-dev:hasTriplesMap km-dev:TriplesMap_5f154f2b-f2ea-48e6-8fee-6a4351f3241d .
+
+km-dev:TriplesMap_5f154f2b-f2ea-48e6-8fee-6a4351f3241d km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x4 rr:tableName "LivestockStatistic_GID-KGE24-07-0007.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasLogicalTable _:node1ka08qd64x4 .
+
+km-dev:TriplesMap_5f154f2b-f2ea-48e6-8fee-6a4351f3241d rr:logicalTable _:node1ka08qd64x4 ;
+	rr:subjectMap _:node1ka08qd64x5 .
+
+_:node1ka08qd64x1 km-dev:hasSubjectMap _:node1ka08qd64x5 .
+
+_:node1ka08qd64x5 km-dev:isPartOfMapping _:node1ka08qd64x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-00071" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007> ;
+	rr:template "{has_identifier_GID-38423}" .
+
+km-dev:PredicateObjectMap_f85428ab-fb74-4ef8-aadd-872eb6646c47 rr:predicate <http://knowdive.disi.unitn.it/etype#has_calendar_year_GID-73242> .
+
+_:node1ka08qd64x6 rr:column "has_calendar_year_GID-73242" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#int" ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasObjectMap _:node1ka08qd64x6 .
+
+km-dev:PredicateObjectMap_f85428ab-fb74-4ef8-aadd-872eb6646c47 rr:objectMap _:node1ka08qd64x6 .
+
+km-dev:TriplesMap_5f154f2b-f2ea-48e6-8fee-6a4351f3241d rr:predicateObjectMap km-dev:PredicateObjectMap_f85428ab-fb74-4ef8-aadd-872eb6646c47 .
+
+km-dev:PredicateObjectMap_f85428ab-fb74-4ef8-aadd-872eb6646c47 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_f85428ab-fb74-4ef8-aadd-872eb6646c47 .
+
+km-dev:PredicateObjectMap_d40fb8d1-402c-4efc-aff7-3fc304c704f9 rr:predicate <http://knowdive.disi.unitn.it/etype#has_head_count_GID-KGE24-07-0014> .
+
+_:node1ka08qd64x7 rr:column "has_head_count_GID-KGE24-07-0014" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#int" ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasObjectMap _:node1ka08qd64x7 .
+
+km-dev:PredicateObjectMap_d40fb8d1-402c-4efc-aff7-3fc304c704f9 rr:objectMap _:node1ka08qd64x7 .
+
+km-dev:TriplesMap_5f154f2b-f2ea-48e6-8fee-6a4351f3241d rr:predicateObjectMap km-dev:PredicateObjectMap_d40fb8d1-402c-4efc-aff7-3fc304c704f9 .
+
+km-dev:PredicateObjectMap_d40fb8d1-402c-4efc-aff7-3fc304c704f9 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_d40fb8d1-402c-4efc-aff7-3fc304c704f9 .
+
+km-dev:PredicateObjectMap_e2828fb1-1cc2-4abd-b959-cc72b8720b27 rr:predicate <http://knowdive.disi.unitn.it/etype#has_loss_of_adult_animals_GID-KGE24-07-0015> .
+
+_:node1ka08qd64x8 rr:column "has_loss_of_adult_animals_GID-KGE24-07-0015" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#int" ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasObjectMap _:node1ka08qd64x8 .
+
+km-dev:PredicateObjectMap_e2828fb1-1cc2-4abd-b959-cc72b8720b27 rr:objectMap _:node1ka08qd64x8 .
+
+km-dev:TriplesMap_5f154f2b-f2ea-48e6-8fee-6a4351f3241d rr:predicateObjectMap km-dev:PredicateObjectMap_e2828fb1-1cc2-4abd-b959-cc72b8720b27 .
+
+km-dev:PredicateObjectMap_e2828fb1-1cc2-4abd-b959-cc72b8720b27 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_e2828fb1-1cc2-4abd-b959-cc72b8720b27 .
+
+km-dev:PredicateObjectMap_275c96c7-1055-44f8-a1e0-64ab68c74ba7 rr:predicate <http://knowdive.disi.unitn.it/etype#has_kind_of_livestock_GID-KGE24-07-0013> .
+
+_:node1ka08qd64x9 rr:column "has_kind_of_livestock_GID-KGE24-07-0013" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasObjectMap _:node1ka08qd64x9 .
+
+km-dev:PredicateObjectMap_275c96c7-1055-44f8-a1e0-64ab68c74ba7 rr:objectMap _:node1ka08qd64x9 .
+
+km-dev:TriplesMap_5f154f2b-f2ea-48e6-8fee-6a4351f3241d rr:predicateObjectMap km-dev:PredicateObjectMap_275c96c7-1055-44f8-a1e0-64ab68c74ba7 .
+
+km-dev:PredicateObjectMap_275c96c7-1055-44f8-a1e0-64ab68c74ba7 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_275c96c7-1055-44f8-a1e0-64ab68c74ba7 .
+
+km-dev:PredicateObjectMap_65fcbc84-8ed3-49a5-acda-35f97c708ac0 rr:predicate <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> .
+
+_:node1ka08qd64x10 rr:column "has_identifier_value" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasObjectMap _:node1ka08qd64x10 .
+
+km-dev:PredicateObjectMap_65fcbc84-8ed3-49a5-acda-35f97c708ac0 rr:objectMap _:node1ka08qd64x10 .
+
+km-dev:TriplesMap_5f154f2b-f2ea-48e6-8fee-6a4351f3241d rr:predicateObjectMap km-dev:PredicateObjectMap_65fcbc84-8ed3-49a5-acda-35f97c708ac0 .
+
+km-dev:PredicateObjectMap_65fcbc84-8ed3-49a5-acda-35f97c708ac0 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08qd64x1 .
+
+_:node1ka08qd64x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_65fcbc84-8ed3-49a5-acda-35f97c708ac0 .

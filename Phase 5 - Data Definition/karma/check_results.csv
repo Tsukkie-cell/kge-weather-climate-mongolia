@@ -1,0 +1,9 @@
+entity type,csv loaded in Karma,karma model,karma rdf,our triples,karma triples,missing,"extra, in the KG","extra, not in the KG",result
+AdministrativeUnit,AdministrativeUnit_GID-45009.csv,AdministrativeUnit-model.ttl,AdministrativeUnit.ttl,3183,3183,0,0,0,same graph
+WeatherStation,WeatherStation_GID-45443.csv,WeatherStation-model.ttl,WeatherStation.ttl,284,328,0,44,0,same graph
+WeatherVariable,WeatherVariable_GID-KGE24-07-0027.csv,WeatherVariable-model.ttl,WeatherVariable.ttl,55,55,0,0,0,same graph
+WeatherObservation,WeatherObservation_sample_Tsetserleg_2024-2025.csv,WeatherObservation-model.ttl,WeatherObservation.ttl,12912,12924,0,12,0,same graph
+ClimateNormal,ClimateNormal_GID-KGE24-07-0006.csv,ClimateNormal-model.ttl,ClimateNormal.ttl,8315,8368,0,53,0,same graph
+LivestockStatistic,LivestockStatistic_GID-KGE24-07-0007.csv,LivestockStatistic-model.ttl,LivestockStatistic.ttl,26949,26971,0,22,0,same graph
+Zud,Zud_GID-KGE24-07-0008.csv,Zud-model.ttl,Zud.ttl,70,70,0,0,0,same graph
+ZudImpact,ZudImpact_GID-KGE24-07-0009.csv,ZudImpact-model.ttl,ZudImpact.ttl,912,945,0,33,0,same graph

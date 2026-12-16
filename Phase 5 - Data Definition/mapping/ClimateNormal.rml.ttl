@@ -1,0 +1,36 @@
+@prefix rr:  <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:  <http://semweb.mmlab.be/ns/ql#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix et:  <http://knowdive.disi.unitn.it/etype#> .
+@prefix map: <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/mapping/> .
+# ClimateNormal: the rows of ClimateNormal_GID-KGE24-07-0006.csv
+map:ClimateNormal a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "ClimateNormal_GID-KGE24-07-0006.csv" ;
+                        rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/{has_identifier_GID-38423}" ;
+                    rr:class et:ClimateNormal_GID-KGE24-07-0006 ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_identifier_GID-38423 ;
+                            rr:objectMap [ rml:reference "has_identifier_GID-38423" ; rr:datatype xsd:string ] ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_reference_period_GID-KGE24-07-0011 ;
+                            rr:objectMap [ rml:reference "has_reference_period_GID-KGE24-07-0011" ; rr:datatype xsd:string ] ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_month_of_the_normal_GID-KGE24-07-0012 ;
+                            rr:objectMap [ rml:reference "has_month_of_the_normal_GID-KGE24-07-0012" ; rr:datatype xsd:int ] ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_value_GID-31440 ;
+                            rr:objectMap [ rml:reference "has_value_GID-31440" ; rr:datatype xsd:float ] ] .
+
+# WeatherStation --has_normals_GID-KGE24-07-0018--> ClimateNormal (the column has_normals_GID-KGE24-07-0018 holds the WeatherStation)
+map:ClimateNormal_has_normals_GID-KGE24-07-0018 a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "ClimateNormal_GID-KGE24-07-0006.csv" ;
+                        rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/{has_normals_GID-KGE24-07-0018}" ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_normals_GID-KGE24-07-0018 ;
+                            rr:objectMap [ rr:template "http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/{has_identifier_GID-38423}" ; rr:termType rr:IRI ] ] .
+
+# WeatherVariable --has_average_GID-95756--> ClimateNormal (the column has_average_GID-95756 holds the WeatherVariable)
+map:ClimateNormal_has_average_GID-95756 a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "ClimateNormal_GID-KGE24-07-0006.csv" ;
+                        rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/{has_average_GID-95756}" ] ;
+    rr:predicateObjectMap [ rr:predicate et:has_average_GID-95756 ;
+                            rr:objectMap [ rr:template "http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/{has_identifier_GID-38423}" ; rr:termType rr:IRI ] ] .

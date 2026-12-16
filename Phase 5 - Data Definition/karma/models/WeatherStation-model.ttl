@@ -1,0 +1,749 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1ka08ofr7x1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "WeatherStation_GID-45443.csv" ;
+	km-dev:modelPublicationTime "1797453004647"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"has_identifier_GID-38423\"}],[{\"columnName\":\"has_name_GID-2\"}],[{\"columnName\":\"has_name_GID-2_alt\"}],[{\"columnName\":\"has_latitude_GID-45423\"}],[{\"columnName\":\"has_longitude_GID-45429\"}],[{\"columnName\":\"has_include_GID-105576\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"has_identifier_GID-38423\"}],[{\"columnName\":\"has_name_GID-2\"}],[{\"columnName\":\"has_name_GID-2_alt\"}],[{\"columnName\":\"has_latitude_GID-45423\"}],[{\"columnName\":\"has_identifier_value\"}],[{\"columnName\":\"has_longitude_GID-45429\"}],[{\"columnName\":\"has_include_GID-105576\"}]]" ;
+	km-dev:hasModelLabel "WeatherStation_GID-45443.csv" ;
+	km-dev:hasBaseURI "http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"\",
+                    \"hasBaseURI\": false,
+                    \"prefix\": \"wcm\",
+                    \"hasPrefix\": true,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"\",
+                    \"hasBaseURI\": true,
+                    \"baseURI\": \"http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/\",
+                    \"hasPrefix\": false,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_identifier_GID-38423\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"has_identifier_value\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return getValue(\\\"has_identifier_GID-38423\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-38423\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_value\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_identifier_GID-38423\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-454431\"
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-38423\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_GID-38423\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_identifier_value\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-454431\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423\",
+                    \"DomainLabel\": \"WeatherStation_GID-454431\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_value\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_identifier_value\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-454431\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"WeatherStation_GID-454431\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_name_GID-2_alt\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-454431\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name_GID-2\",
+                    \"DomainLabel\": \"WeatherStation_GID-454431\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2_alt\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_name_GID-2_alt\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_latitude_GID-45423\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-454431\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423\",
+                    \"DomainLabel\": \"WeatherStation_GID-454431\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-45423\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_latitude_GID-45423\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_longitude_GID-45429\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-454431\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429\",
+                    \"DomainLabel\": \"WeatherStation_GID-454431\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:float\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-45429\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_longitude_GID-45429\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"has_include_GID-105576\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-450091\"
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_include_GID-105576\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"has_include_GID-105576\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-454431\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_include_GID-105576\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443\",
+                    \"isProvenance\": false,
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-450091\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_c98c685f-f561-46a8-b652-998a725c3bdd a rr:TriplesMap .
+
+_:node1ka08ofr7x1 km-dev:hasTriplesMap km-dev:TriplesMap_c98c685f-f561-46a8-b652-998a725c3bdd .
+
+km-dev:TriplesMap_c98c685f-f561-46a8-b652-998a725c3bdd km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x2 rr:tableName "WeatherStation_GID-45443.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasLogicalTable _:node1ka08ofr7x2 .
+
+km-dev:TriplesMap_c98c685f-f561-46a8-b652-998a725c3bdd rr:logicalTable _:node1ka08ofr7x2 ;
+	rr:subjectMap _:node1ka08ofr7x3 .
+
+_:node1ka08ofr7x1 km-dev:hasSubjectMap _:node1ka08ofr7x3 .
+
+_:node1ka08ofr7x3 km-dev:isPartOfMapping _:node1ka08ofr7x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-450091" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> ;
+	rr:template "{has_include_GID-105576}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_8e031c40-9ee6-4f64-ab14-ebe7501f0e7d rr:predicate <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> .
+
+km-dev:RefObjectMap_a8f8be9b-0c09-4fa3-b29f-a96bf0db8260 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_82d37b1b-536d-4c1c-a104-b1ab3c6c0ea7 ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasObjectMap km-dev:RefObjectMap_a8f8be9b-0c09-4fa3-b29f-a96bf0db8260 .
+
+km-dev:PredicateObjectMap_8e031c40-9ee6-4f64-ab14-ebe7501f0e7d rr:objectMap km-dev:RefObjectMap_a8f8be9b-0c09-4fa3-b29f-a96bf0db8260 .
+
+km-dev:TriplesMap_c98c685f-f561-46a8-b652-998a725c3bdd rr:predicateObjectMap km-dev:PredicateObjectMap_8e031c40-9ee6-4f64-ab14-ebe7501f0e7d .
+
+km-dev:PredicateObjectMap_8e031c40-9ee6-4f64-ab14-ebe7501f0e7d a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_8e031c40-9ee6-4f64-ab14-ebe7501f0e7d .
+
+km-dev:TriplesMap_82d37b1b-536d-4c1c-a104-b1ab3c6c0ea7 a rr:TriplesMap .
+
+_:node1ka08ofr7x1 km-dev:hasTriplesMap km-dev:TriplesMap_82d37b1b-536d-4c1c-a104-b1ab3c6c0ea7 .
+
+km-dev:TriplesMap_82d37b1b-536d-4c1c-a104-b1ab3c6c0ea7 km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x4 rr:tableName "WeatherStation_GID-45443.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasLogicalTable _:node1ka08ofr7x4 .
+
+km-dev:TriplesMap_82d37b1b-536d-4c1c-a104-b1ab3c6c0ea7 rr:logicalTable _:node1ka08ofr7x4 ;
+	rr:subjectMap _:node1ka08ofr7x5 .
+
+_:node1ka08ofr7x1 km-dev:hasSubjectMap _:node1ka08ofr7x5 .
+
+_:node1ka08ofr7x5 km-dev:isPartOfMapping _:node1ka08ofr7x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#WeatherStation_GID-454431" ;
+	rr:class <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> ;
+	rr:template "{has_identifier_GID-38423}" .
+
+km-dev:PredicateObjectMap_8eddef1b-861e-4856-97ad-082de8ca4ed6 rr:predicate <http://knowdive.disi.unitn.it/etype#has_name_GID-2> .
+
+_:node1ka08ofr7x6 rr:column "has_name_GID-2" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasObjectMap _:node1ka08ofr7x6 .
+
+km-dev:PredicateObjectMap_8eddef1b-861e-4856-97ad-082de8ca4ed6 rr:objectMap _:node1ka08ofr7x6 .
+
+km-dev:TriplesMap_82d37b1b-536d-4c1c-a104-b1ab3c6c0ea7 rr:predicateObjectMap km-dev:PredicateObjectMap_8eddef1b-861e-4856-97ad-082de8ca4ed6 .
+
+km-dev:PredicateObjectMap_8eddef1b-861e-4856-97ad-082de8ca4ed6 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_8eddef1b-861e-4856-97ad-082de8ca4ed6 .
+
+km-dev:PredicateObjectMap_241fa1e3-cc73-4b13-9ac5-99b8fc6c35d8 rr:predicate <http://knowdive.disi.unitn.it/etype#has_name_GID-2> .
+
+_:node1ka08ofr7x7 rr:column "has_name_GID-2_alt" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasObjectMap _:node1ka08ofr7x7 .
+
+km-dev:PredicateObjectMap_241fa1e3-cc73-4b13-9ac5-99b8fc6c35d8 rr:objectMap _:node1ka08ofr7x7 .
+
+km-dev:TriplesMap_82d37b1b-536d-4c1c-a104-b1ab3c6c0ea7 rr:predicateObjectMap km-dev:PredicateObjectMap_241fa1e3-cc73-4b13-9ac5-99b8fc6c35d8 .
+
+km-dev:PredicateObjectMap_241fa1e3-cc73-4b13-9ac5-99b8fc6c35d8 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_241fa1e3-cc73-4b13-9ac5-99b8fc6c35d8 .
+
+km-dev:PredicateObjectMap_5a2e95a1-b05a-4ee3-95ce-cb18d697dd71 rr:predicate <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> .
+
+_:node1ka08ofr7x8 rr:column "has_latitude_GID-45423" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasObjectMap _:node1ka08ofr7x8 .
+
+km-dev:PredicateObjectMap_5a2e95a1-b05a-4ee3-95ce-cb18d697dd71 rr:objectMap _:node1ka08ofr7x8 .
+
+km-dev:TriplesMap_82d37b1b-536d-4c1c-a104-b1ab3c6c0ea7 rr:predicateObjectMap km-dev:PredicateObjectMap_5a2e95a1-b05a-4ee3-95ce-cb18d697dd71 .
+
+km-dev:PredicateObjectMap_5a2e95a1-b05a-4ee3-95ce-cb18d697dd71 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_5a2e95a1-b05a-4ee3-95ce-cb18d697dd71 .
+
+km-dev:PredicateObjectMap_fc529aaa-b6e4-412d-afb7-17250496303b rr:predicate <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> .
+
+_:node1ka08ofr7x9 rr:column "has_identifier_value" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasObjectMap _:node1ka08ofr7x9 .
+
+km-dev:PredicateObjectMap_fc529aaa-b6e4-412d-afb7-17250496303b rr:objectMap _:node1ka08ofr7x9 .
+
+km-dev:TriplesMap_82d37b1b-536d-4c1c-a104-b1ab3c6c0ea7 rr:predicateObjectMap km-dev:PredicateObjectMap_fc529aaa-b6e4-412d-afb7-17250496303b .
+
+km-dev:PredicateObjectMap_fc529aaa-b6e4-412d-afb7-17250496303b a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_fc529aaa-b6e4-412d-afb7-17250496303b .
+
+km-dev:PredicateObjectMap_b254cb4f-f27a-4fda-9480-078a4800d81e rr:predicate <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> .
+
+_:node1ka08ofr7x10 rr:column "has_longitude_GID-45429" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#float" ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasObjectMap _:node1ka08ofr7x10 .
+
+km-dev:PredicateObjectMap_b254cb4f-f27a-4fda-9480-078a4800d81e rr:objectMap _:node1ka08ofr7x10 .
+
+km-dev:TriplesMap_82d37b1b-536d-4c1c-a104-b1ab3c6c0ea7 rr:predicateObjectMap km-dev:PredicateObjectMap_b254cb4f-f27a-4fda-9480-078a4800d81e .
+
+km-dev:PredicateObjectMap_b254cb4f-f27a-4fda-9480-078a4800d81e a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka08ofr7x1 .
+
+_:node1ka08ofr7x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_b254cb4f-f27a-4fda-9480-078a4800d81e .
