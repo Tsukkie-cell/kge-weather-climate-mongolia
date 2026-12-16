@@ -1,0 +1,10 @@
+entity_type,entities,data_properties,data_values,object_properties_out,links_out,object_properties_in,links_in
+AdministrativeUnit,361,6,2483,4,4385,1,339
+WeatherStation,49,4,191,2,1520024,1,44
+WeatherVariable,11,4,44,2,1520024,0,0
+WeatherObservation,1518757,3,4556271,0,0,2,3037514
+ClimateNormal,1267,4,4514,0,0,2,2534
+LivestockStatistic,3850,5,19249,0,0,1,3850
+Zud,11,6,59,1,152,0,0
+ZudImpact,152,3,456,0,0,2,304
+total,1524458,21,4583267,9,3044585,9,3044585

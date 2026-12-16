@@ -1,0 +1,7 @@
+comparison,level,terms (alpha),covered (alpha and beta),coverage,detail
+Teleontology vs CQs,etype,8,8,1.00,the 8 entity types of Table 5
+Teleontology vs CQs,property,27,27,1.00,"properties used by the 16 queries; not used by any CQ: has_evidence_GID-31284, has_time_granularity_GID-KGE24-07-0010, has_unit_of_measurement_GID-64359"
+Teleontology vs SOSA,etype,13,3,0.23,"sosa:Platform = WeatherStation (rdfs:seeAlso); sosa:ObservableProperty = WeatherVariable (rdfs:seeAlso); sosa:Observation = WeatherObservation, ClimateNormal (rdfs:seeAlso)"
+Teleontology vs SOSA,property,23,4,0.17,"sosa:phenomenonTime = has_date (rdfs:seeAlso); sosa:hasSimpleResult = has_value (same meaning); sosa:observedProperty = has_measure (same meaning, other direction); sosa:madeObservation = has_record (close: our station is the platform, not a sensor)"
+Teleontology vs schema.org (fragment of Table 23),etype,4,4,1.00,"schema:AdministrativeArea = AdministrativeUnit; schema:Place = Location (general type); schema:Event = Zud, Event (general type); schema:Observation = LivestockStatistic"
+Teleontology vs schema.org (fragment of Table 23),property,4,4,1.00,schema:containedInPlace = has_belong_to; schema:containsPlace = has_include; schema:startDate = has_start_date; schema:endDate = has_end

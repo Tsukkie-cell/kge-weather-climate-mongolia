@@ -1,0 +1,15 @@
+# CQ3: On how many days was it colder than -30 °C at Tsetserleg station in winter 2024-2025?
+# Answer in Phases 2-4 (from the files): 0 days below -30 C (data on 73 of 90 days, 2024-12 to 2025-02)
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Winter = December to February; a day is colder than -30 C when its minimum (TMIN_D) is.
+SELECT (SUM(IF(?value < -30, 1, 0)) AS ?coldDays) (COUNT(?obs) AS ?daysWithData) WHERE {
+  ?station a et:WeatherStation_GID-45443 ;
+           et:has_name_GID-2 "Tsetserleg" ;
+           et:has_record_GID-97397 ?obs .
+  ?variable et:has_identifier_GID-38423 "TMIN_D" ;
+            et:has_measure_GID-95789 ?obs .
+  ?obs et:has_date_GID-73018 ?date ;
+       et:has_value_GID-31440 ?value .
+  FILTER (?date >= "2024-12-01T00:00:00"^^xsd:dateTime && ?date <= "2025-02-28T00:00:00"^^xsd:dateTime)
+}

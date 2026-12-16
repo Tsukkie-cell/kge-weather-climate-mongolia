@@ -1,0 +1,79 @@
+check,detail,problems
+triples,"AdministrativeUnit: expected 3183, in the KG files 3183; missing 0, extra 0",0
+triples,"WeatherStation: expected 284, in the KG files 284; missing 0, extra 0",0
+triples,"WeatherVariable: expected 55, in the KG files 55; missing 0, extra 0",0
+triples,"WeatherObservation: expected 9112542, in the KG files 9112542; missing 0, extra 0",0
+triples,"ClimateNormal: expected 8315, in the KG files 8315; missing 0, extra 0",0
+triples,"LivestockStatistic: expected 26949, in the KG files 26949; missing 0, extra 0",0
+triples,"Zud: expected 70, in the KG files 70; missing 0, extra 0",0
+triples,"ZudImpact: expected 912, in the KG files 912; missing 0, extra 0",0
+entities,"AdministrativeUnit: rows 361, entities 361",0
+entities,"WeatherStation: rows 49, entities 49",0
+entities,"WeatherVariable: rows 11, entities 11",0
+entities,"WeatherObservation: rows 1518757, entities 1518757",0
+entities,"ClimateNormal: rows 1267, entities 1267",0
+entities,"LivestockStatistic: rows 3850, entities 3850",0
+entities,"Zud: rows 11, entities 11",0
+entities,"ZudImpact: rows 152, entities 152",0
+entities,entities with two entity types,0
+identifiers,has_identifier differs from the IRI,0
+identifiers,entities without has_identifier,0
+links,"has_average_GID-95756: 1267 links, domain or range missing",0
+links,"has_belong_to_GID-106011: 339 links, domain or range missing",0
+links,"has_cause_GID-100755: 152 links, domain or range missing",0
+links,"has_include_GID-105576: 44 links, domain or range missing",0
+links,"has_measure_GID-95789: 1518757 links, domain or range missing",0
+links,"has_normals_GID-KGE24-07-0018: 1267 links, domain or range missing",0
+links,"has_record_GID-97397: 1518757 links, domain or range missing",0
+links,"has_report_GID-97244: 3850 links, domain or range missing",0
+links,"has_suffer_GID-103071: 152 links, domain or range missing",0
+domains,"has_GLIDE_number_GID-KGE24-07-0017: 4 values, subject outside the domain",0
+datatypes,has_GLIDE_number_GID-KGE24-07-0017: values that are not a valid xsd:string (read from the files),0
+domains,"has_administrative_level_GID-KGE24-07-0005: 361 values, subject outside the domain",0
+datatypes,has_administrative_level_GID-KGE24-07-0005: values that are not a valid xsd:int (read from the files),0
+domains,"has_administrative_unit_type_GID-KGE24-07-0004: 361 values, subject outside the domain",0
+datatypes,has_administrative_unit_type_GID-KGE24-07-0004: values that are not a valid xsd:string (read from the files),0
+domains,"has_calendar_year_GID-73242: 3850 values, subject outside the domain",0
+datatypes,has_calendar_year_GID-73242: values that are not a valid xsd:int (read from the files),0
+domains,"has_date_GID-73018: 1518757 values, subject outside the domain",0
+datatypes,has_date_GID-73018: values that are not a valid xsd:dateTime (read from the files),0
+domains,"has_end_GID-73583: 11 values, subject outside the domain",0
+datatypes,has_end_GID-73583: values that are not a valid xsd:dateTime (read from the files),0
+domains,"has_evidence_GID-31284: 11 values, subject outside the domain",0
+datatypes,has_evidence_GID-31284: values that are not a valid xsd:string (read from the files),0
+domains,"has_head_count_GID-KGE24-07-0014: 3849 values, subject outside the domain",0
+datatypes,has_head_count_GID-KGE24-07-0014: values that are not a valid xsd:int (read from the files),0
+domains,"has_identifier_GID-38423: 1524458 values, subject outside the domain",0
+datatypes,has_identifier_GID-38423: values that are not a valid xsd:string (read from the files),0
+domains,"has_kind_of_livestock_GID-KGE24-07-0013: 3850 values, subject outside the domain",0
+datatypes,has_kind_of_livestock_GID-KGE24-07-0013: values that are not a valid xsd:string (read from the files),0
+domains,"has_latitude_GID-45423: 380 values, subject outside the domain",0
+datatypes,has_latitude_GID-45423: values that are not a valid xsd:float (read from the files),0
+domains,"has_longitude_GID-45429: 380 values, subject outside the domain",0
+datatypes,has_longitude_GID-45429: values that are not a valid xsd:float (read from the files),0
+domains,"has_loss_of_adult_animals_GID-KGE24-07-0015: 4002 values, subject outside the domain",0
+datatypes,has_loss_of_adult_animals_GID-KGE24-07-0015: values that are not a valid xsd:int (read from the files),0
+domains,"has_loss_rate_GID-KGE24-07-0016: 152 values, subject outside the domain",0
+datatypes,has_loss_rate_GID-KGE24-07-0016: values that are not a valid xsd:float (read from the files),0
+domains,"has_month_of_the_normal_GID-KGE24-07-0012: 1267 values, subject outside the domain",0
+datatypes,has_month_of_the_normal_GID-KGE24-07-0012: values that are not a valid xsd:int (read from the files),0
+domains,"has_name_GID-2: 804 values, subject outside the domain",0
+datatypes,has_name_GID-2: values that are not a valid xsd:string or @en/@mn (read from the files),0
+domains,"has_reference_period_GID-KGE24-07-0011: 1267 values, subject outside the domain",0
+datatypes,has_reference_period_GID-KGE24-07-0011: values that are not a valid xsd:string (read from the files),0
+domains,"has_start_date_GID-KGE24-07-0029: 11 values, subject outside the domain",0
+datatypes,has_start_date_GID-KGE24-07-0029: values that are not a valid xsd:dateTime (read from the files),0
+domains,"has_time_granularity_GID-KGE24-07-0010: 11 values, subject outside the domain",0
+datatypes,has_time_granularity_GID-KGE24-07-0010: values that are not a valid xsd:string (read from the files),0
+domains,"has_unit_of_measurement_GID-64359: 11 values, subject outside the domain",0
+datatypes,has_unit_of_measurement_GID-64359: values that are not a valid xsd:string (read from the files),0
+domains,"has_value_GID-31440: 1519470 values, subject outside the domain",0
+datatypes,has_value_GID-31440: values that are not a valid xsd:float (read from the files),0
+identifying sets,AdministrativeUnit {has_identifier_GID-38423}: duplicate value sets,0
+identifying sets,WeatherStation {has_identifier_GID-38423}: duplicate value sets,0
+identifying sets,WeatherVariable {has_identifier_GID-38423}: duplicate value sets,0
+identifying sets,Zud {has_identifier_GID-38423}: duplicate value sets,0
+identifying sets,"WeatherObservation {^has_record_GID-97397, ^has_measure_GID-95789, has_date_GID-73018}: duplicate value sets",0
+identifying sets,"ClimateNormal {^has_normals_GID-KGE24-07-0018, ^has_average_GID-95756, has_reference_period_GID-KGE24-07-0011, has_month_of_the_normal_GID-KGE24-07-0012}: duplicate value sets",0
+identifying sets,"LivestockStatistic {^has_report_GID-97244, has_calendar_year_GID-73242, has_kind_of_livestock_GID-KGE24-07-0013}: duplicate value sets",0
+identifying sets,"ZudImpact {^has_cause_GID-100755, ^has_suffer_GID-103071}: duplicate value sets",0

@@ -1,0 +1,15 @@
+# CQ8: Which sums of Övörkhangai aimag have no weather station?
+# Answer in Phases 2-4 (from the files): 16 of 19 sums have no station in the KG
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?sum ?name ?hasStation WHERE {
+  ?aimag a et:AdministrativeUnit_GID-45009 ;
+         et:has_name_GID-2 "Övörkhangai"@en ;
+         et:has_administrative_unit_type_GID-KGE24-07-0004 "aimag" .
+  ?sum et:has_belong_to_GID-106011 ?aimag ;
+       et:has_administrative_unit_type_GID-KGE24-07-0004 "sum" ;
+       et:has_name_GID-2 ?name .
+  FILTER (LANG(?name) = "en")
+  BIND (EXISTS { ?sum et:has_include_GID-105576 ?station } AS ?hasStation)
+}
+ORDER BY ?hasStation ?name

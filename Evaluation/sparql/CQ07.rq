@@ -1,0 +1,24 @@
+# CQ7: How many snowstorm days did each station in Övörkhangai aimag record in winter 2023-2024?
+# Answer in Phases 2-4 (from the files): Arvaiheer: 7 days (2 months), Kharkhorin: 21 days (3 months)
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Stations hosted by a sum of the aimag; monthly SNOWSTORM_DAYS_M, December 2023 to February 2024.
+SELECT ?station (GROUP_CONCAT(DISTINCT ?name; SEPARATOR=" / ") AS ?names) ?days ?months WHERE {
+  { SELECT ?station (SUM(?value) AS ?days) (COUNT(?obs) AS ?months) WHERE {
+      ?aimag a et:AdministrativeUnit_GID-45009 ;
+             et:has_name_GID-2 "Övörkhangai"@en ;
+             et:has_administrative_unit_type_GID-KGE24-07-0004 "aimag" .
+      ?sum et:has_belong_to_GID-106011 ?aimag ;
+           et:has_administrative_unit_type_GID-KGE24-07-0004 "sum" ;
+           et:has_include_GID-105576 ?station .
+      ?station et:has_record_GID-97397 ?obs .
+      ?variable et:has_identifier_GID-38423 "SNOWSTORM_DAYS_M" ;
+                et:has_measure_GID-95789 ?obs .
+      ?obs et:has_date_GID-73018 ?date ;
+           et:has_value_GID-31440 ?value .
+      FILTER (?date >= "2023-12-01T00:00:00"^^xsd:dateTime && ?date <= "2024-02-29T00:00:00"^^xsd:dateTime)
+    } GROUP BY ?station }
+  ?station et:has_name_GID-2 ?name .
+}
+GROUP BY ?station ?days ?months
+ORDER BY ?names

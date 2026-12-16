@@ -1,0 +1,13 @@
+# CQ10: Which winters since 1991 were zud winters?
+# Answer in Phases 2-4 (from the files): 11 winters: 1999-2000, 2000-2001, 2001-2002, 2009-2010, 2015-2016, 2016-2017, 2017-2018, 2019-2020, 2020-2021, 2022-2023, 2023-2024
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?zud ?name ?start ?end ?glide WHERE {
+  ?zud a et:Zud_GID-KGE24-07-0008 ;
+       et:has_name_GID-2 ?name ;
+       et:has_start_date_GID-KGE24-07-0029 ?start ;
+       et:has_end_GID-73583 ?end .
+  OPTIONAL { ?zud et:has_GLIDE_number_GID-KGE24-07-0017 ?glide }
+  FILTER (YEAR(?start) >= 1991)
+}
+ORDER BY ?start

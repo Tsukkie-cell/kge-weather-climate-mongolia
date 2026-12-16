@@ -1,0 +1,14 @@
+# CQ5: Which aimags were affected by the 2023-2024 zud?
+# Answer in Phases 2-4 (from the files): 19 aimags and the capital: Arkhangai, Bayan-Ölgii, Bayankhongor, Bulgan, Darkhan-Uul, Dornod, Dornogovi, Dundgovi, Govi-Altai, Govisümber, Khentii, Khövsgöl, Ömnögovi, Orkhon, Selenge, Sükhbaatar, Töv, Ulaanbaatar, Uvs, Zavkhan
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?unit ?name ?type WHERE {
+  ?zud a et:Zud_GID-KGE24-07-0008 ;
+       et:has_name_GID-2 "Zud 2023-2024" ;
+       et:has_cause_GID-100755 ?impact .
+  ?unit et:has_suffer_GID-103071 ?impact ;
+        et:has_name_GID-2 ?name ;
+        et:has_administrative_unit_type_GID-KGE24-07-0004 ?type .
+  FILTER (LANG(?name) = "en")
+}
+ORDER BY ?name

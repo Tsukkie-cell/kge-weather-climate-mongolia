@@ -1,0 +1,254 @@
+# Metadata of the project Weather and Climate Change in Mongolia, readable by machines.
+# <#catalog>: a DCAT catalog of every dataset of the Datasets sheet (metadata.xlsx);
+# <#kg>: the final KG in detail, with DCAT and VoID. Written by make_metadata.py.
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix et: <http://knowdive.disi.unitn.it/etype#> .
+@base <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/blob/main/Metadata/kg-metadata.ttl> .
+
+<#catalog> a dcat:Catalog ;
+    dct:title "Weather and Climate Change in Mongolia: the resources of the project"@en ;
+    dct:description "The data, language and knowledge resources, mappings, queries and the final knowledge graph made with the iTelos methodology in the project Weather and Climate Change in Mongolia (Knowledge Graph Engineering, National University of Mongolia, 2026)."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ;
+    dct:publisher <#num> ;
+    dct:issued "2026-11-19"^^xsd:date ;
+    dct:modified "2026-12-17"^^xsd:date ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> , <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    foaf:homepage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia> ;
+    dcat:dataset <#d01> , <#d02> , <#d03> , <#d04> , <#d05> , <#d06> , <#d07> , <#d08> , <#d09> , <#d10> , <#kg> , <#d12> .
+
+<#amarzolboo> a foaf:Person ;
+    foaf:name "Amarzolboo Enkhbat" ; foaf:givenName "Amarzolboo" ; foaf:familyName "Enkhbat" ;
+    foaf:homepage <https://github.com/Tsukkie-cell> .
+<#baasandulam> a foaf:Person ; foaf:name "Baasandulam" ; foaf:givenName "Baasandulam" .
+<#num> a foaf:Organization ; foaf:name "National University of Mongolia" .
+
+<#d01> a dcat:Dataset ;
+    dct:title "PFSheet (version 2)"@en ;
+    dct:description "Personas, scenarios, the 16 competency questions and their entities, properties and Focus."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ; dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:issued "2026-11-19"^^xsd:date ; dcat:version "2.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcat:keyword "competency questions"@en , "personas"@en , "purpose"@en ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/blob/main/Phase%201%20-%20Purpose%20Formalization/PFSheet.xlsx> ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "PFSheet.xlsx" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
+        dcat:byteSize 17203 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%201%20-%20Purpose%20Formalization/PFSheet.xlsx> ] .
+
+<#d02> a dcat:Dataset ;
+    dct:title "Phase 2 dataset"@en ;
+    dct:description "The collected and cleaned data of the purpose: one CSV file per entity, with the collection log, the cleaning log and the decisions."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ; dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dct:issued "2026-11-19"^^xsd:date ; dcat:version "1.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> , <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dcat:keyword "weather stations"@en , "observations"@en , "livestock"@en , "zud"@en , "administrative units"@en ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/blob/main/Phase%202%20-%20Information%20Gathering/Phase2_Dataset.zip> ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "Phase2_Dataset.zip" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/zip> ;
+        dcat:byteSize 7057135 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%202%20-%20Information%20Gathering/Phase2_Dataset.zip> ] .
+
+<#d03> a dcat:Dataset ;
+    dct:title "Language resource v1"@en ;
+    dct:description "64 concepts of the purpose with their words and glosses in English and Mongolian and their UKC concept IDs."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ; dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:issued "2026-11-26"^^xsd:date ; dcat:version "1.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> , <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dcat:keyword "language resource"@en , "UKC"@en , "English"@en , "Mongolian"@en ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/blob/main/Phase%203%20-%20Language%20Definition/LanguageResource_WeatherClimateMongolia.xlsx> ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "LanguageResource_WeatherClimateMongolia.xlsx" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
+        dcat:byteSize 12700 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%203%20-%20Language%20Definition/LanguageResource_WeatherClimateMongolia.xlsx> ] .
+
+<#d04> a dcat:Dataset ;
+    dct:title "Filtered resources"@en ;
+    dct:description "The Phase 2 dataset filtered to the concepts of the language resource, with the filtering script."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ; dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dct:issued "2026-11-26"^^xsd:date ; dcat:version "1.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> , <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dcat:keyword "filtered dataset"@en ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/blob/main/Phase%203%20-%20Language%20Definition/FilteredResources.zip> ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "FilteredResources.zip" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/zip> ;
+        dcat:byteSize 6903067 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%203%20-%20Language%20Definition/FilteredResources.zip> ] .
+
+<#d05> a dcat:Dataset ;
+    dct:title "Language resource v2"@en ;
+    dct:description "Language resource v1 with a concept ID for every element of the teleology (71 concepts)."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ; dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:issued "2026-12-10"^^xsd:date ; dcat:version "2.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> , <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dcat:keyword "language resource"@en , "UKC"@en ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/blob/main/Phase%204%20-%20Knowledge%20Definition/LanguageResource_WeatherClimateMongolia_v2.xlsx> ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "LanguageResource_WeatherClimateMongolia_v2.xlsx" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
+        dcat:byteSize 13320 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%204%20-%20Knowledge%20Definition/LanguageResource_WeatherClimateMongolia_v2.xlsx> ] .
+
+<#d06> a dcat:Dataset ;
+    dct:title "Knowledge teleontology"@en ;
+    dct:description "21 classes (frame, 7 UKC general types, 8 entity types), 9 object and 21 data properties; range of has_name widened to rdf:PlainLiteral in Phase 5 (R14)."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ; dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:issued "2026-12-17"^^xsd:date ; dcat:version "2.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> , <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dcat:keyword "ontology"@en , "teleontology"@en , "OWL"@en ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/blob/main/Phase%204%20-%20Knowledge%20Definition/WeatherClimateMongolia_teleontology.owl> ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "WeatherClimateMongolia_teleontology.owl" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/rdf+xml> ;
+        dcat:byteSize 46235 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%204%20-%20Knowledge%20Definition/WeatherClimateMongolia_teleontology.owl> ] .
+
+<#d07> a dcat:Dataset ;
+    dct:title "Teleology"@en ;
+    dct:description "The 8 entity types directly under their kind, with the same 30 properties as the teleontology (R14 applied)."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ; dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:issued "2026-12-17"^^xsd:date ; dcat:version "2.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> , <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dcat:keyword "ontology"@en , "teleology"@en , "OWL"@en ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/blob/main/Phase%204%20-%20Knowledge%20Definition/WeatherClimateMongolia_teleology.owl> ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "WeatherClimateMongolia_teleology.owl" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/rdf+xml> ;
+        dcat:byteSize 44869 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%204%20-%20Knowledge%20Definition/WeatherClimateMongolia_teleology.owl> ] .
+
+<#d08> a dcat:Dataset ;
+    dct:title "Aligned datasets"@en ;
+    dct:description "One CSV file per entity type; the column names are the properties of the teleology (1,524,458 rows)."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ; dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dct:issued "2026-12-10"^^xsd:date ; dcat:version "1.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> , <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dcat:keyword "aligned data"@en ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/blob/main/Phase%204%20-%20Knowledge%20Definition/AlignedDatasets.zip> ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "AlignedDatasets.zip" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/zip> ;
+        dcat:byteSize 10885436 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%204%20-%20Knowledge%20Definition/AlignedDatasets.zip> ] .
+
+<#d09> a dcat:Dataset ;
+    dct:title "RML mapping models"@en ;
+    dct:description "The mapping of each aligned file onto the teleology (entity IRIs, semantic types, links), in RML; run with Morph-KGC on the full files, it generates the KG."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ; dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:issued "2026-12-17"^^xsd:date ; dcat:version "1.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcat:keyword "mapping"@en , "RML"@en , "R2RML"@en , "Morph-KGC"@en ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/tree/main/Phase%205%20-%20Data%20Definition/mapping> .
+
+<#d10> a dcat:Dataset ;
+    dct:title "Karma mapping models"@en ;
+    dct:description "The 8 mapping models made in Karma (R2RML in Turtle), with Karma's RDF and report of each worksheet; for all 8 the RDF of Karma is the same graph as the RML mapping on the same rows (check_results.csv)."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ; dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:issued "2026-12-17"^^xsd:date ; dcat:version "1.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcat:keyword "mapping"@en , "Karma"@en , "R2RML"@en ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/tree/main/Phase%205%20-%20Data%20Definition/karma> .
+
+<#d12> a dcat:Dataset ;
+    dct:title "Competency queries"@en ;
+    dct:description "The 16 competency questions as SPARQL 1.1 queries, with their results on the final KG; Oxigraph and GraphDB 12 give the same 16 answers."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ; dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:issued "2026-12-17"^^xsd:date ; dcat:version "1.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcat:keyword "SPARQL"@en , "competency questions"@en ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/tree/main/Evaluation/sparql> .
+
+<#kg> a dcat:Dataset, void:Dataset ;
+    dct:title "Weather and Climate Change in Mongolia KG"@en ;
+    dct:description "A knowledge graph of the weather and climate of Mongolia and its effect on herding: 49 weather stations and 1.5 million daily, monthly and yearly observations (1991-2025), 1991-2020 climate normals, the 361 administrative units (aimags, the capital, sums and districts), livestock statistics by aimag and year, and the 11 zud winters since 1999 with their impact on each aimag. Built with the iTelos methodology for the 16 competency questions of a herder, an emergency officer, a student of environmental science and a journalist."@en ;
+    dct:creator <#amarzolboo> , <#baasandulam> ;
+    dct:publisher <#num> ;
+    dct:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dct:issued "2026-12-17"^^xsd:date ; dct:modified "2026-12-17"^^xsd:date ; dcat:version "1.0" ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en> , <http://id.loc.gov/vocabulary/iso639-1/mn> ;
+    dcat:keyword "weather"@en , "climate change"@en , "Mongolia"@en , "zud"@en , "livestock"@en , "weather station"@en , "knowledge graph"@en ;
+    dct:spatial <https://www.geonames.org/2029969/> ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "1991-01-01"^^xsd:date ; dcat:endDate "2025-12-31"^^xsd:date ] ;
+    dct:source <https://data.1212.mn> , <https://www.ncei.noaa.gov/pub/data/ghcn/daily> , <https://data.humdata.org/dataset/cod-ab-mng> , <https://reliefweb.int> , <https://go.ifrc.org> ;
+    dct:conformsTo <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%204%20-%20Knowledge%20Definition/WeatherClimateMongolia_teleontology.owl> ;
+    dcat:landingPage <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/tree/main/Phase%205%20-%20Data%20Definition/kg> ;
+    void:feature <http://www.w3.org/ns/formats/Turtle> ;
+    void:vocabulary <http://knowdive.disi.unitn.it/etype#> ;
+    void:uriSpace "http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/" ;
+    void:exampleResource <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044282> ;
+    void:triples 9152310 ;
+    void:entities 1524458 ;
+    void:classes 8 ;
+    void:properties 31 ;
+    void:classPartition [ void:class et:AdministrativeUnit_GID-45009 ; void:entities 361 ] ;
+    void:classPartition [ void:class et:WeatherStation_GID-45443 ; void:entities 49 ] ;
+    void:classPartition [ void:class et:WeatherVariable_GID-KGE24-07-0027 ; void:entities 11 ] ;
+    void:classPartition [ void:class et:WeatherObservation_GID-KGE24-07-0028 ; void:entities 1518757 ] ;
+    void:classPartition [ void:class et:ClimateNormal_GID-KGE24-07-0006 ; void:entities 1267 ] ;
+    void:classPartition [ void:class et:LivestockStatistic_GID-KGE24-07-0007 ; void:entities 3850 ] ;
+    void:classPartition [ void:class et:Zud_GID-KGE24-07-0008 ; void:entities 11 ] ;
+    void:classPartition [ void:class et:ZudImpact_GID-KGE24-07-0009 ; void:entities 152 ] ;
+    void:propertyPartition [ void:property et:has_GLIDE_number_GID-KGE24-07-0017 ; void:triples 4 ] ;
+    void:propertyPartition [ void:property et:has_administrative_level_GID-KGE24-07-0005 ; void:triples 361 ] ;
+    void:propertyPartition [ void:property et:has_administrative_unit_type_GID-KGE24-07-0004 ; void:triples 361 ] ;
+    void:propertyPartition [ void:property et:has_average_GID-95756 ; void:triples 1267 ] ;
+    void:propertyPartition [ void:property et:has_belong_to_GID-106011 ; void:triples 339 ] ;
+    void:propertyPartition [ void:property et:has_calendar_year_GID-73242 ; void:triples 3850 ] ;
+    void:propertyPartition [ void:property et:has_cause_GID-100755 ; void:triples 152 ] ;
+    void:propertyPartition [ void:property et:has_date_GID-73018 ; void:triples 1518757 ] ;
+    void:propertyPartition [ void:property et:has_end_GID-73583 ; void:triples 11 ] ;
+    void:propertyPartition [ void:property et:has_evidence_GID-31284 ; void:triples 11 ] ;
+    void:propertyPartition [ void:property et:has_head_count_GID-KGE24-07-0014 ; void:triples 3849 ] ;
+    void:propertyPartition [ void:property et:has_identifier_GID-38423 ; void:triples 1524458 ] ;
+    void:propertyPartition [ void:property et:has_include_GID-105576 ; void:triples 44 ] ;
+    void:propertyPartition [ void:property et:has_kind_of_livestock_GID-KGE24-07-0013 ; void:triples 3850 ] ;
+    void:propertyPartition [ void:property et:has_latitude_GID-45423 ; void:triples 380 ] ;
+    void:propertyPartition [ void:property et:has_longitude_GID-45429 ; void:triples 380 ] ;
+    void:propertyPartition [ void:property et:has_loss_of_adult_animals_GID-KGE24-07-0015 ; void:triples 4002 ] ;
+    void:propertyPartition [ void:property et:has_loss_rate_GID-KGE24-07-0016 ; void:triples 152 ] ;
+    void:propertyPartition [ void:property et:has_measure_GID-95789 ; void:triples 1518757 ] ;
+    void:propertyPartition [ void:property et:has_month_of_the_normal_GID-KGE24-07-0012 ; void:triples 1267 ] ;
+    void:propertyPartition [ void:property et:has_name_GID-2 ; void:triples 804 ] ;
+    void:propertyPartition [ void:property et:has_normals_GID-KGE24-07-0018 ; void:triples 1267 ] ;
+    void:propertyPartition [ void:property et:has_record_GID-97397 ; void:triples 1518757 ] ;
+    void:propertyPartition [ void:property et:has_reference_period_GID-KGE24-07-0011 ; void:triples 1267 ] ;
+    void:propertyPartition [ void:property et:has_report_GID-97244 ; void:triples 3850 ] ;
+    void:propertyPartition [ void:property et:has_start_date_GID-KGE24-07-0029 ; void:triples 11 ] ;
+    void:propertyPartition [ void:property et:has_suffer_GID-103071 ; void:triples 152 ] ;
+    void:propertyPartition [ void:property et:has_time_granularity_GID-KGE24-07-0010 ; void:triples 11 ] ;
+    void:propertyPartition [ void:property et:has_unit_of_measurement_GID-64359 ; void:triples 11 ] ;
+    void:propertyPartition [ void:property et:has_value_GID-31440 ; void:triples 1519470 ] ;
+    void:propertyPartition [ void:property <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ; void:triples 1524458 ] ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/AdministrativeUnit.ttl> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/ClimateNormal.ttl> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/LivestockStatistic.ttl> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part1.ttl.gz> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part2.ttl.gz> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part3.ttl.gz> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part4.ttl.gz> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part5.ttl.gz> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part6.ttl.gz> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherStation.ttl> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherVariable.ttl> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/Zud.ttl> ;
+    void:dataDump <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/ZudImpact.ttl> ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "AdministrativeUnit.ttl" ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+        dcat:byteSize 147535 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/AdministrativeUnit.ttl> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "ClimateNormal.ttl" ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+        dcat:byteSize 467523 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/ClimateNormal.ttl> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "LivestockStatistic.ttl" ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+        dcat:byteSize 1407528 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/LivestockStatistic.ttl> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "WeatherObservation_part1.ttl.gz" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/gzip> ;
+        dcat:byteSize 4927408 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part1.ttl.gz> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "WeatherObservation_part2.ttl.gz" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/gzip> ;
+        dcat:byteSize 5087861 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part2.ttl.gz> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "WeatherObservation_part3.ttl.gz" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/gzip> ;
+        dcat:byteSize 5227108 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part3.ttl.gz> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "WeatherObservation_part4.ttl.gz" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/gzip> ;
+        dcat:byteSize 5150550 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part4.ttl.gz> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "WeatherObservation_part5.ttl.gz" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/gzip> ;
+        dcat:byteSize 5053999 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part5.ttl.gz> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "WeatherObservation_part6.ttl.gz" ; dcat:mediaType <https://www.iana.org/assignments/media-types/application/gzip> ;
+        dcat:byteSize 1393013 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherObservation_part6.ttl.gz> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "WeatherStation.ttl" ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+        dcat:byteSize 13464 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherStation.ttl> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "WeatherVariable.ttl" ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+        dcat:byteSize 3158 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/WeatherVariable.ttl> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "Zud.ttl" ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+        dcat:byteSize 4617 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/Zud.ttl> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "ZudImpact.ttl" ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+        dcat:byteSize 46160 ; dcat:downloadURL <https://github.com/Tsukkie-cell/kge-weather-climate-mongolia/raw/main/Phase%205%20-%20Data%20Definition/kg/ZudImpact.ttl> ] .

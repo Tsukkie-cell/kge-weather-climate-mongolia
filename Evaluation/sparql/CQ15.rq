@@ -1,0 +1,13 @@
+# CQ15: In which sum and aimag is Mandalgovi station located?
+# Answer in Phases 2-4 (from the files): Saintsagaan sum, Dundgovi aimag
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?sumName ?aimagName WHERE {
+  ?station a et:WeatherStation_GID-45443 ;
+           et:has_name_GID-2 "Mandalgovi" .
+  ?sum et:has_include_GID-105576 ?station ;
+       et:has_name_GID-2 ?sumName ;
+       et:has_belong_to_GID-106011 ?aimag .
+  ?aimag et:has_name_GID-2 ?aimagName .
+  FILTER (LANG(?sumName) = "en" && LANG(?aimagName) = "en")
+}

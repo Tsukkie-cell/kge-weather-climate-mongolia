@@ -1,0 +1,49 @@
+# CQ12: Which aimag lost the most livestock in each zud winter?
+# Answer in Phases 2-4 (from the files): 1999-2000: Dundgovi; 2000-2001: Zavkhan; 2001-2002: Govi-Altai; 2009-2010: Övörkhangai; 2015-2016: Uvs; 2016-2017: Khövsgöl; 2017-2018: Övörkhangai; 2019-2020: Arkhangai; 2020-2021: Bayankhongor; 2022-2023: Khentii; 2023-2024: Sükhbaatar
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# All aimags and the capital, affected or not: the loss is the ZudImpact of the unit if it
+# has one, otherwise its adult losses of the spring year (the same rule as CQ6).
+SELECT ?zudName ?unitName ?loss WHERE {
+  { SELECT ?zud (MAX(?loss) AS ?maxLoss) WHERE {
+    ?zud a et:Zud_GID-KGE24-07-0008 ;
+         et:has_end_GID-73583 ?end .
+    BIND (YEAR(?end) AS ?spring)
+    ?unit a et:AdministrativeUnit_GID-45009 ;
+          et:has_administrative_level_GID-KGE24-07-0005 ?level .
+    FILTER (?level = 1)
+    OPTIONAL { ?zud et:has_cause_GID-100755 ?impact .
+               ?unit et:has_suffer_GID-103071 ?impact .
+               ?impact et:has_loss_of_adult_animals_GID-KGE24-07-0015 ?impactLost . }
+    OPTIONAL { { SELECT ?unit ?year (SUM(?l) AS ?statLost) WHERE {
+                   ?unit et:has_report_GID-97244 ?s .
+                   ?s et:has_calendar_year_GID-73242 ?year ;
+                      et:has_loss_of_adult_animals_GID-KGE24-07-0015 ?l .
+                 } GROUP BY ?unit ?year }
+               FILTER (?year = ?spring) }
+    BIND (COALESCE(?impactLost, ?statLost) AS ?loss)
+    FILTER (BOUND(?loss))
+  } GROUP BY ?zud }
+    ?zud a et:Zud_GID-KGE24-07-0008 ;
+         et:has_end_GID-73583 ?end .
+    BIND (YEAR(?end) AS ?spring)
+    ?unit a et:AdministrativeUnit_GID-45009 ;
+          et:has_administrative_level_GID-KGE24-07-0005 ?level .
+    FILTER (?level = 1)
+    OPTIONAL { ?zud et:has_cause_GID-100755 ?impact .
+               ?unit et:has_suffer_GID-103071 ?impact .
+               ?impact et:has_loss_of_adult_animals_GID-KGE24-07-0015 ?impactLost . }
+    OPTIONAL { { SELECT ?unit ?year (SUM(?l) AS ?statLost) WHERE {
+                   ?unit et:has_report_GID-97244 ?s .
+                   ?s et:has_calendar_year_GID-73242 ?year ;
+                      et:has_loss_of_adult_animals_GID-KGE24-07-0015 ?l .
+                 } GROUP BY ?unit ?year }
+               FILTER (?year = ?spring) }
+    BIND (COALESCE(?impactLost, ?statLost) AS ?loss)
+    FILTER (BOUND(?loss))
+  FILTER (?loss = ?maxLoss)
+  ?zud et:has_name_GID-2 ?zudName .
+  ?unit et:has_name_GID-2 ?unitName .
+  FILTER (LANG(?unitName) = "en")
+}
+ORDER BY ?zudName

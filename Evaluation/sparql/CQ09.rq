@@ -1,0 +1,22 @@
+# CQ9: How has the average yearly temperature at Ulaanbaatar station changed since 1991?
+# Answer in Phases 2-4 (from the files): 21 valid years (2005-2025); linear trend +0.42 C per decade
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Yearly mean air temperature (TAVG_Y); trend = least-squares slope, per decade.
+# Years are centred on 2000 and values cast to double, so the sums keep their precision.
+SELECT (COUNT(?v) AS ?years) (MIN(?year) AS ?first) (MAX(?year) AS ?last)
+       ((COUNT(?v) * SUM(?x * ?v) - SUM(?x) * SUM(?v)) /
+        (COUNT(?v) * SUM(?x * ?x) - SUM(?x) * SUM(?x)) * 10 AS ?trendPerDecade)
+WHERE {
+  ?station a et:WeatherStation_GID-45443 ;
+           et:has_name_GID-2 "Ulaanbaatar" ;
+           et:has_record_GID-97397 ?obs .
+  ?variable et:has_identifier_GID-38423 "TAVG_Y" ;
+            et:has_measure_GID-95789 ?obs .
+  ?obs et:has_date_GID-73018 ?date ;
+       et:has_value_GID-31440 ?value .
+  BIND (YEAR(?date) AS ?year)
+  FILTER (?year >= 1991)
+  BIND (xsd:double(?year - 2000) AS ?x)
+  BIND (xsd:double(?value) AS ?v)
+}

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this knowledge graph or its resources, please cite them as below."
+type: dataset
+title: "Weather and Climate Change in Mongolia: a knowledge graph"
+abstract: >-
+  A knowledge graph of the weather and climate of Mongolia and its effect on herding:
+  49 weather stations and 1.5 million daily, monthly and yearly observations (1991-2025),
+  the 1991-2020 climate normals, the 361 administrative units (aimags, the capital, sums
+  and districts), livestock statistics by aimag and year, and the 11 zud winters since 1999
+  with their impact on each aimag: 1,524,458 entities and 9,152,310 triples. Built with the
+  iTelos methodology for the 16 competency questions of a herder, an emergency officer,
+  a student of environmental science and a journalist, in the course Knowledge Graph
+  Engineering of the National University of Mongolia.
+authors:
+  - given-names: Amarzolboo
+    family-names: Enkhbat
+    affiliation: "National University of Mongolia, School of Information Technology and Electronics, Department of Computer Science"
+  - given-names: Baasandulam
+    affiliation: "National University of Mongolia"
+version: "1.0"
+date-released: 2026-12-17
+license: CC-BY-NC-4.0
+url: "https://github.com/Tsukkie-cell/kge-weather-climate-mongolia"
+repository-code: "https://github.com/Tsukkie-cell/kge-weather-climate-mongolia"
+keywords:
+  - knowledge graph
+  - iTelos
+  - weather
+  - climate change
+  - Mongolia
+  - zud
+  - livestock
+  - RDF
+  - SPARQL
+  - DCAT

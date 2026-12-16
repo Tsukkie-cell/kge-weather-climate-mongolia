@@ -1,0 +1,34 @@
+# CQ1: Which weather station is the closest to the centre of Ikh Tamir sum?
+# Answer in Phases 2-4 (from the files): Tsetserleg (MGM00044282), 40 km from the sum centre
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# The sum is found by its Mongolian name (COD-AB writes the English name "Ixtamir").
+# Distance: equirectangular approximation in km. SPARQL 1.1 has no COS or SQRT, so
+# cos is its Taylor series (error < 1e-5 at Mongolian latitudes) and the square root
+# is taken with Newton's method; the ranking uses the squared distance.
+SELECT ?station ?name ?id ?km WHERE {
+  { SELECT ?station ?d2 WHERE {
+      ?aimag a et:AdministrativeUnit_GID-45009 ;
+             et:has_name_GID-2 "Arkhangai"@en ;
+             et:has_administrative_unit_type_GID-KGE24-07-0004 "aimag" .
+      ?sum   et:has_belong_to_GID-106011 ?aimag ;
+             et:has_name_GID-2 "Их тамир"@mn ;
+             et:has_latitude_GID-45423 ?lat0 ;
+             et:has_longitude_GID-45429 ?lon0 .
+      ?station a et:WeatherStation_GID-45443 ;
+             et:has_latitude_GID-45423 ?lat ;
+             et:has_longitude_GID-45429 ?lon .
+      BIND (xsd:double(?lat0 + ?lat) / 2 * 0.017453292519943295 AS ?phi)
+      BIND (1 - ?phi*?phi/2 + ?phi*?phi*?phi*?phi/24 - ?phi*?phi*?phi*?phi*?phi*?phi/720 AS ?cosphi)
+      BIND (xsd:double(?lon - ?lon0) * ?cosphi * 111.19508 AS ?dx)
+      BIND (xsd:double(?lat - ?lat0) * 111.19508 AS ?dy)
+      BIND (?dx*?dx + ?dy*?dy AS ?d2)
+    } ORDER BY ?d2 LIMIT 1 }
+  ?station et:has_identifier_GID-38423 ?id ;
+           et:has_name_GID-2 ?name .
+  BIND (50.0 AS ?x0)
+  BIND ((?x0 + ?d2/?x0) / 2 AS ?x1)  BIND ((?x1 + ?d2/?x1) / 2 AS ?x2)
+  BIND ((?x2 + ?d2/?x2) / 2 AS ?x3)  BIND ((?x3 + ?d2/?x3) / 2 AS ?x4)
+  BIND ((?x4 + ?d2/?x4) / 2 AS ?x5)  BIND ((?x5 + ?d2/?x5) / 2 AS ?x6)
+  BIND (ROUND(?x6) AS ?km)
+}

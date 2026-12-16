@@ -1,0 +1,14 @@
+HermiT 1.4.3.456 (the reasoner of Protege 5.6.9), run through its OWL API with Check.java.
+KG sample: every entity of the KG except the observations (5,701 entities), plus the 2,152
+observations of the Karma sample (Tsetserleg station, 2024-2025): 52,680 triples, 7,853 individuals.
+
+teleology v1 (Phase 4) + KG sample      53,006 axioms -> INCONSISTENT
+teleology v2 (R14)     + KG sample      53,006 axioms -> consistent
+teleontology v1        + KG sample      53,052 axioms -> INCONSISTENT
+teleontology v2 (R14)  + KG sample      53,052 axioms -> consistent
+teleology v2 alone, teleontology v2 alone                -> consistent
+
+Cause of v1: the names of the administrative units are language-tagged (@en, @mn), and
+has_name_GID-2 had the range xsd:string, whose values have no language tag. R14 widens the
+range (and the four "has_name some ..." restrictions) to rdf:PlainLiteral.
+The same check with the names written without a language tag was consistent with v1.

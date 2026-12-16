@@ -1,0 +1,15 @@
+# CQ4: How many animals of each type died in Arkhangai aimag in 2024?
+# Answer in Phases 2-4 (from the files): camel: 100, cattle: 153,600, goat: 211,000, horse: 56,700, sheep: 571,900
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?kind ?lost WHERE {
+  ?aimag a et:AdministrativeUnit_GID-45009 ;
+         et:has_name_GID-2 "Arkhangai"@en ;
+         et:has_administrative_unit_type_GID-KGE24-07-0004 "aimag" ;
+         et:has_report_GID-97244 ?stat .
+  ?stat et:has_calendar_year_GID-73242 ?year ;
+        et:has_kind_of_livestock_GID-KGE24-07-0013 ?kind ;
+        et:has_loss_of_adult_animals_GID-KGE24-07-0015 ?lost .
+  FILTER (?year = 2024)
+}
+ORDER BY ?kind

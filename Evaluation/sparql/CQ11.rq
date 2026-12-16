@@ -1,0 +1,30 @@
+# CQ11: How much rain fell at Mandalgovi station in summer 2022, compared with its 1991-2020 average?
+# Answer in Phases 2-4 (from the files): JJA 2022: 123 mm; 1991-2020 normal: 99 mm (125 %)
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Summer = June to August. Total of the monthly precipitation (PRCP_M) against the sum of
+# the three monthly normals of 1991-2020. GHCN writes Mandalgobi; NSO writes Mandalgovi.
+# Ranges instead of IN: GraphDB 12 matches IN (6, 7, 8) by term, and the months are xsd:int.
+SELECT ?total ?normal (?total / ?normal * 100 AS ?percent) WHERE {
+  { SELECT (SUM(?value) AS ?total) WHERE {
+      ?station a et:WeatherStation_GID-45443 ;
+               et:has_name_GID-2 "Mandalgovi" ;
+               et:has_record_GID-97397 ?obs .
+      ?variable et:has_identifier_GID-38423 "PRCP_M" ;
+                et:has_measure_GID-95789 ?obs .
+      ?obs et:has_date_GID-73018 ?date ;
+           et:has_value_GID-31440 ?value .
+      FILTER (YEAR(?date) = 2022 && MONTH(?date) >= 6 && MONTH(?date) <= 8)
+  } }
+  { SELECT (SUM(?n) AS ?normal) WHERE {
+      ?station a et:WeatherStation_GID-45443 ;
+               et:has_name_GID-2 "Mandalgovi" ;
+               et:has_normals_GID-KGE24-07-0018 ?cn .
+      ?variable et:has_identifier_GID-38423 "PRCP_M" ;
+                et:has_average_GID-95756 ?cn .
+      ?cn et:has_reference_period_GID-KGE24-07-0011 "1991-2020" ;
+          et:has_month_of_the_normal_GID-KGE24-07-0012 ?month ;
+          et:has_value_GID-31440 ?n .
+      FILTER (?month >= 6 && ?month <= 8)
+  } }
+}

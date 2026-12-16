@@ -1,0 +1,24 @@
+# CQ16: What share of its livestock did each aimag lose in 2024?
+# Answer in Phases 2-4 (from the files): 21 aimags and the capital; highest: Sükhbaatar 47.3 %, Khentii 34.2 %, Govisümber 32.1 %
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Share = adult losses in 2024 / head count at the end of 2023, all kinds together.
+SELECT ?unit ?name ?type ?lost ?herd ?share WHERE {
+  { SELECT ?unit (SUM(?l) AS ?lost) WHERE {
+      ?unit et:has_report_GID-97244 ?s .
+      ?s et:has_calendar_year_GID-73242 ?year ;
+         et:has_loss_of_adult_animals_GID-KGE24-07-0015 ?l .
+      FILTER (?year = 2024)
+  } GROUP BY ?unit }
+  { SELECT ?unit (SUM(?h) AS ?herd) WHERE {
+      ?unit et:has_report_GID-97244 ?s .
+      ?s et:has_calendar_year_GID-73242 ?year ;
+         et:has_head_count_GID-KGE24-07-0014 ?h .
+      FILTER (?year = 2023)
+  } GROUP BY ?unit }
+  BIND (?lost / ?herd AS ?share)
+  ?unit et:has_name_GID-2 ?name ;
+        et:has_administrative_unit_type_GID-KGE24-07-0004 ?type .
+  FILTER (LANG(?name) = "en")
+}
+ORDER BY DESC(?share)

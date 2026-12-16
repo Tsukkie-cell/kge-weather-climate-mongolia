@@ -1,0 +1,33 @@
+# CQ6: How many livestock did Övörkhangai aimag lose in the 2023-2024 zud?
+# Answer in Phases 2-4 (from the files): 115,300 adult animals (2.4 % of the herd)
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Loss in a zud: the ZudImpact of the aimag if it has one; otherwise the adult losses of
+# the spring year of the zud (LivestockStatistic) over the herd at the end of the year before.
+SELECT ?lost ?rate ?source WHERE {
+  ?aimag a et:AdministrativeUnit_GID-45009 ;
+         et:has_name_GID-2 "Övörkhangai"@en ;
+         et:has_administrative_unit_type_GID-KGE24-07-0004 "aimag" .
+  ?zud a et:Zud_GID-KGE24-07-0008 ;
+       et:has_name_GID-2 "Zud 2023-2024" ;
+       et:has_end_GID-73583 ?end .
+  BIND (YEAR(?end) AS ?spring)
+  OPTIONAL { ?zud et:has_cause_GID-100755 ?impact .
+             ?aimag et:has_suffer_GID-103071 ?impact .
+             ?impact et:has_loss_of_adult_animals_GID-KGE24-07-0015 ?impactLost ;
+                     et:has_loss_rate_GID-KGE24-07-0016 ?impactRate . }
+  { SELECT ?aimag (?year AS ?y1) (SUM(?l) AS ?lostSpring) WHERE {
+      ?aimag et:has_report_GID-97244 ?s .
+      ?s et:has_calendar_year_GID-73242 ?year ;
+         et:has_loss_of_adult_animals_GID-KGE24-07-0015 ?l .
+    } GROUP BY ?aimag ?year }
+  { SELECT ?aimag (?year AS ?y0) (SUM(?h) AS ?herdBefore) WHERE {
+      ?aimag et:has_report_GID-97244 ?s .
+      ?s et:has_calendar_year_GID-73242 ?year ;
+         et:has_head_count_GID-KGE24-07-0014 ?h .
+    } GROUP BY ?aimag ?year }
+  FILTER (?y1 = ?spring && ?y0 = ?spring - 1)
+  BIND (COALESCE(?impactLost, ?lostSpring) AS ?lost)
+  BIND (COALESCE(?impactRate, ?lostSpring / ?herdBefore) AS ?rate)
+  BIND (IF(BOUND(?impactLost), "ZudImpact", "LivestockStatistic") AS ?source)
+}

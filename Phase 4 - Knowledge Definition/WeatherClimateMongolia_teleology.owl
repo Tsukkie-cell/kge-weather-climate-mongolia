@@ -1,0 +1,885 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://knowdive.disi.unitn.it/etype#"
+     xml:base="http://knowdive.disi.unitn.it/etype"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://knowdive.disi.unitn.it/etype">
+        <rdfs:label xml:lang="en">Weather and Climate Change in Mongolia - teleology</rdfs:label>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#GID -->
+
+    <owl:AnnotationProperty rdf:about="http://knowdive.disi.unitn.it/etype#GID"/>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#isEtype -->
+
+    <owl:AnnotationProperty rdf:about="http://knowdive.disi.unitn.it/etype#isEtype"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_average_GID-95756 -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_average_GID-95756">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#ClimateNormal_GID-KGE24-07-0006"/>
+        <GID>95756</GID>
+        <rdfs:comment xml:lang="en">Compute the average of</rdfs:comment>
+        <rdfs:label xml:lang="en">is averaged in</rdfs:label>
+        <rdfs:label xml:lang="mn">дундажлах</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_belong_to_GID-106011 -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_belong_to_GID-106011">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009"/>
+        <GID>106011</GID>
+        <rdfs:comment xml:lang="en">Be a part or adjunct</rdfs:comment>
+        <rdfs:label xml:lang="en">is part of</rdfs:label>
+        <rdfs:label xml:lang="mn">бүрэлдэхүүнд орох</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/containedInPlace"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_cause_GID-100755 -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_cause_GID-100755">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Zud_GID-KGE24-07-0008"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#ZudImpact_GID-KGE24-07-0009"/>
+        <GID>100755</GID>
+        <rdfs:comment xml:lang="en">Give rise to; cause to happen or occur, not always intentionally</rdfs:comment>
+        <rdfs:label xml:lang="en">causes</rdfs:label>
+        <rdfs:label xml:lang="mn">учруулах</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_include_GID-105576 -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_include_GID-105576">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443"/>
+        <GID>105576</GID>
+        <rdfs:comment xml:lang="en">Have as a part, be made up out of</rdfs:comment>
+        <rdfs:label xml:lang="en">hosts</rdfs:label>
+        <rdfs:label xml:lang="mn">агуулах</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/containsPlace"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_measure_GID-95789 -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_measure_GID-95789">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherObservation_GID-KGE24-07-0028"/>
+        <GID>95789</GID>
+        <rdfs:comment xml:lang="en">Determine the measurements of something or somebody, take measurements of</rdfs:comment>
+        <rdfs:label xml:lang="en">is measured in</rdfs:label>
+        <rdfs:label xml:lang="mn">хэмжих</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_normals_GID-KGE24-07-0018 -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_normals_GID-KGE24-07-0018">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#ClimateNormal_GID-KGE24-07-0006"/>
+        <GID>KGE24-07-0018</GID>
+        <rdfs:comment xml:lang="en">A relation between a weather station and a climate normal computed from its observations</rdfs:comment>
+        <rdfs:label xml:lang="en">has normals</rdfs:label>
+        <rdfs:label xml:lang="mn">олон жилийн дундажтай байх</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_record_GID-97397 -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_record_GID-97397">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherObservation_GID-KGE24-07-0028"/>
+        <GID>97397</GID>
+        <rdfs:comment xml:lang="en">Make a record of; set down in permanent form</rdfs:comment>
+        <rdfs:label xml:lang="en">records</rdfs:label>
+        <rdfs:label xml:lang="mn">бүртгэх</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_report_GID-97244 -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_report_GID-97244">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007"/>
+        <GID>97244</GID>
+        <rdfs:comment xml:lang="en">Announce as the result of an investigation, or announce something to the proper authorities</rdfs:comment>
+        <rdfs:label xml:lang="en">reports</rdfs:label>
+        <rdfs:label xml:lang="mn">мэдээлэх</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_suffer_GID-103071 -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_suffer_GID-103071">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#ZudImpact_GID-KGE24-07-0009"/>
+        <GID>103071</GID>
+        <rdfs:comment xml:lang="en">Undergo or be subjected to</rdfs:comment>
+        <rdfs:label xml:lang="en">suffers</rdfs:label>
+        <rdfs:label xml:lang="mn">өртөх</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_GLIDE_number_GID-KGE24-07-0017 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_GLIDE_number_GID-KGE24-07-0017">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Zud_GID-KGE24-07-0008"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <GID>KGE24-07-0017</GID>
+        <rdfs:comment xml:lang="en">An identifier that the GLobal IDEntifier system gives to one disaster event</rdfs:comment>
+        <rdfs:label xml:lang="en">GLIDE number</rdfs:label>
+        <rdfs:label xml:lang="mn">GLIDE дугаар</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_administrative_level_GID-KGE24-07-0005 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_administrative_level_GID-KGE24-07-0005">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <GID>KGE24-07-0005</GID>
+        <rdfs:comment xml:lang="en">A rank of an administrative unit in the territorial hierarchy of Mongolia: 1 for an aimag or the capital city, 2 for a sum or a district</rdfs:comment>
+        <rdfs:label xml:lang="en">administrative level</rdfs:label>
+        <rdfs:label xml:lang="mn">засаг захиргааны шат</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_administrative_unit_type_GID-KGE24-07-0004 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_administrative_unit_type_GID-KGE24-07-0004">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <GID>KGE24-07-0004</GID>
+        <rdfs:comment xml:lang="en">A category that tells which kind of administrative unit of Mongolia a unit is: aimag, sum, capital city or district</rdfs:comment>
+        <rdfs:label xml:lang="en">administrative unit type</rdfs:label>
+        <rdfs:label xml:lang="mn">засаг захиргааны нэгжийн төрөл</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_calendar_year_GID-73242 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_calendar_year_GID-73242">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <GID>73242</GID>
+        <rdfs:comment xml:lang="en">The year (reckoned from January 1 to December 31) according to Gregorian calendar</rdfs:comment>
+        <rdfs:label xml:lang="en">calendar year</rdfs:label>
+        <rdfs:label xml:lang="mn">хуанлийн жил</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_date_GID-73018 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_date_GID-73018">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherObservation_GID-KGE24-07-0028"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <GID>73018</GID>
+        <rdfs:comment xml:lang="en">The particular day, month, or year (usually according to the Gregorian calendar) that an event occurred</rdfs:comment>
+        <rdfs:label xml:lang="en">date (observation time)</rdfs:label>
+        <rdfs:label xml:lang="mn">огноо</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.w3.org/ns/sosa/phenomenonTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_end_GID-73583 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_end_GID-73583">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Zud_GID-KGE24-07-0008"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <GID>73583</GID>
+        <rdfs:comment xml:lang="en">The point in time at which something ends</rdfs:comment>
+        <rdfs:label xml:lang="en">end (end date)</rdfs:label>
+        <rdfs:label xml:lang="mn">төгсгөл</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/endDate"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_evidence_GID-31284 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_evidence_GID-31284">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Zud_GID-KGE24-07-0008"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <GID>31284</GID>
+        <rdfs:comment xml:lang="en">Your basis for belief or disbelief; knowledge on which to base belief</rdfs:comment>
+        <rdfs:label xml:lang="en">evidence</rdfs:label>
+        <rdfs:label xml:lang="mn">нотолгоо</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_head_count_GID-KGE24-07-0014 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_head_count_GID-KGE24-07-0014">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <GID>KGE24-07-0014</GID>
+        <rdfs:comment xml:lang="en">A number of livestock animals counted in an administrative unit at the end of a year</rdfs:comment>
+        <rdfs:label xml:lang="en">head count</rdfs:label>
+        <rdfs:label xml:lang="mn">тоо толгой</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ClimateNormal_GID-KGE24-07-0006"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherObservation_GID-KGE24-07-0028"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ZudImpact_GID-KGE24-07-0009"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Zud_GID-KGE24-07-0008"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <GID>38423</GID>
+        <rdfs:comment xml:lang="en">A symbol that establishes the identity of the one bearing it</rdfs:comment>
+        <rdfs:label xml:lang="en">identifier</rdfs:label>
+        <rdfs:label xml:lang="mn">танигч</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_kind_of_livestock_GID-KGE24-07-0013 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_kind_of_livestock_GID-KGE24-07-0013">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <GID>KGE24-07-0013</GID>
+        <rdfs:comment xml:lang="en">A category that tells which of the five kinds of Mongolian livestock a figure is about: camel, horse, cattle, sheep or goat</rdfs:comment>
+        <rdfs:label xml:lang="en">kind of livestock</rdfs:label>
+        <rdfs:label xml:lang="mn">малын төрөл</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <GID>45423</GID>
+        <rdfs:comment xml:lang="en">The angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself</rdfs:comment>
+        <rdfs:label xml:lang="en">latitude</rdfs:label>
+        <rdfs:label xml:lang="mn">өргөрөг</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <GID>45429</GID>
+        <rdfs:comment xml:lang="en">The angular distance between a point on any meridian and the prime meridian at Greenwich</rdfs:comment>
+        <rdfs:label xml:lang="en">longitude</rdfs:label>
+        <rdfs:label xml:lang="mn">уртраг</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_loss_of_adult_animals_GID-KGE24-07-0015 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_loss_of_adult_animals_GID-KGE24-07-0015">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ZudImpact_GID-KGE24-07-0009"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <GID>KGE24-07-0015</GID>
+        <rdfs:comment xml:lang="en">A number of adult livestock animals that died during a year in an administrative unit</rdfs:comment>
+        <rdfs:label xml:lang="en">loss of adult animals</rdfs:label>
+        <rdfs:label xml:lang="mn">том малын зүй бус хорогдол</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_loss_rate_GID-KGE24-07-0016 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_loss_rate_GID-KGE24-07-0016">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ZudImpact_GID-KGE24-07-0009"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <GID>KGE24-07-0016</GID>
+        <rdfs:comment xml:lang="en">A share of a herd that died: the adult animals lost divided by the head count at the end of the year before</rdfs:comment>
+        <rdfs:label xml:lang="en">loss rate</rdfs:label>
+        <rdfs:label xml:lang="mn">хорогдлын хувь</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_month_of_the_normal_GID-KGE24-07-0012 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_month_of_the_normal_GID-KGE24-07-0012">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ClimateNormal_GID-KGE24-07-0006"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <GID>KGE24-07-0012</GID>
+        <rdfs:comment xml:lang="en">A number from 1 to 12 that names the calendar month a climate normal is for, or 0 when the normal is for the whole year</rdfs:comment>
+        <rdfs:label xml:lang="en">month of the normal</rdfs:label>
+        <rdfs:label xml:lang="mn">олон жилийн дунджийн сар</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_name_GID-2 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_name_GID-2">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Zud_GID-KGE24-07-0008"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral"/>
+        <GID>2</GID>
+        <rdfs:comment xml:lang="en">A language unit by which a person or thing is known</rdfs:comment>
+        <rdfs:label xml:lang="en">name</rdfs:label>
+        <rdfs:label xml:lang="mn">нэр</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_reference_period_GID-KGE24-07-0011 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_reference_period_GID-KGE24-07-0011">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ClimateNormal_GID-KGE24-07-0006"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <GID>KGE24-07-0011</GID>
+        <rdfs:comment xml:lang="en">A run of calendar years over which climate normals are averaged, such as 1991-2020</rdfs:comment>
+        <rdfs:label xml:lang="en">reference period</rdfs:label>
+        <rdfs:label xml:lang="mn">суурь үе</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_start_date_GID-KGE24-07-0029 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_start_date_GID-KGE24-07-0029">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Zud_GID-KGE24-07-0008"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <GID>KGE24-07-0029</GID>
+        <rdfs:comment xml:lang="en">The first day of an event</rdfs:comment>
+        <rdfs:label xml:lang="en">start date</rdfs:label>
+        <rdfs:label xml:lang="mn">эхлэх огноо</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/startDate"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <GID>KGE24-07-0010</GID>
+        <rdfs:comment xml:lang="en">A length of the time period that one value covers, such as a day, a month or a year</rdfs:comment>
+        <rdfs:label xml:lang="en">time granularity</rdfs:label>
+        <rdfs:label xml:lang="mn">хугацааны нарийвчлал</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <GID>64359</GID>
+        <rdfs:comment xml:lang="en">Any division of quantity accepted as a standard of measurement or exchange</rdfs:comment>
+        <rdfs:label xml:lang="en">unit of measurement</rdfs:label>
+        <rdfs:label xml:lang="mn">хэмжих нэгж</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_value_GID-31440 -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_value_GID-31440">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ClimateNormal_GID-KGE24-07-0006"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherObservation_GID-KGE24-07-0028"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <GID>31440</GID>
+        <rdfs:comment xml:lang="en">A numerical quantity measured or assigned or computed</rdfs:comment>
+        <rdfs:label xml:lang="en">value</rdfs:label>
+        <rdfs:label xml:lang="mn">утга</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Action_kind_GID-120018 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Action_kind_GID-120018">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID-1"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Context_GID-120016"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_administrative_level_GID-KGE24-07-0005"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_administrative_unit_type_GID-KGE24-07-0004"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_name_GID-2"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <GID>45009</GID>
+        <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+        <rdfs:comment xml:lang="en">A district defined for administrative purposes</rdfs:comment>
+        <rdfs:label xml:lang="en">administrative district</rdfs:label>
+        <rdfs:label xml:lang="mn">засаг захиргааны нэгж</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/AdministrativeArea"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#ClimateNormal_GID-KGE24-07-0006 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#ClimateNormal_GID-KGE24-07-0006">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Action_kind_GID-120018"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_month_of_the_normal_GID-KGE24-07-0012"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_reference_period_GID-KGE24-07-0011"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_value_GID-31440"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <GID>KGE24-07-0006</GID>
+        <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+        <rdfs:comment xml:lang="en">A long-term average of a weather variable at a weather station over a 30-year reference period, for one calendar month or for the whole year</rdfs:comment>
+        <rdfs:label xml:lang="en">climate normal</rdfs:label>
+        <rdfs:label xml:lang="mn">олон жилийн дундаж</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#ComplexType -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#ComplexType"/>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Context_GID-120016 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Context_GID-120016">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID-1"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Entity_GID-1 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Entity_GID-1">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#ComplexType"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Function_kind_GID-120019 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Function_kind_GID-120019">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID-1"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#LivestockStatistic_GID-KGE24-07-0007">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Action_kind_GID-120018"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_calendar_year_GID-73242"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_head_count_GID-KGE24-07-0014"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_kind_of_livestock_GID-KGE24-07-0013"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_loss_of_adult_animals_GID-KGE24-07-0015"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <GID>KGE24-07-0007</GID>
+        <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+        <rdfs:comment xml:lang="en">A yearly official figure about one kind of livestock in an administrative unit: its head count and its losses</rdfs:comment>
+        <rdfs:label xml:lang="en">livestock statistic</rdfs:label>
+        <rdfs:label xml:lang="mn">малын статистик</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/Observation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Real_kind_GID-120017 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Real_kind_GID-120017">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID-1"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#WeatherObservation_GID-KGE24-07-0028 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#WeatherObservation_GID-KGE24-07-0028">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Action_kind_GID-120018"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_date_GID-73018"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_value_GID-31440"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <GID>KGE24-07-0028</GID>
+        <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+        <rdfs:comment xml:lang="en">A measurement that gives the value of one atmospheric measure at one station for one day, month or year, read directly or computed from daily readings</rdfs:comment>
+        <rdfs:label xml:lang="en">weather observation</rdfs:label>
+        <rdfs:label xml:lang="mn">цаг уурын ажиглалт</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Context_GID-120016"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_name_GID-2"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <GID>45443</GID>
+        <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+        <rdfs:comment xml:lang="en">One of a network of observation posts where meteorological data is recorded</rdfs:comment>
+        <rdfs:label xml:lang="en">weather station</rdfs:label>
+        <rdfs:label xml:lang="mn">цаг уурын станц</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.w3.org/ns/sosa/Platform"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Context_GID-120016"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_name_GID-2"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <GID>KGE24-07-0027</GID>
+        <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+        <rdfs:comment xml:lang="en">A measure of the state of the atmosphere that a station reports, with a fixed unit and a fixed time step of a day, a month or a year</rdfs:comment>
+        <rdfs:label xml:lang="en">weather variable</rdfs:label>
+        <rdfs:label xml:lang="mn">цаг уурын үзүүлэлт</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#ZudImpact_GID-KGE24-07-0009 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#ZudImpact_GID-KGE24-07-0009">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Action_kind_GID-120018"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_loss_of_adult_animals_GID-KGE24-07-0015"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_loss_rate_GID-KGE24-07-0016"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <GID>KGE24-07-0009</GID>
+        <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+        <rdfs:comment xml:lang="en">A loss of livestock that one zud caused in one administrative unit</rdfs:comment>
+        <rdfs:label xml:lang="en">zud impact</rdfs:label>
+        <rdfs:label xml:lang="mn">зудын хохирол</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Zud_GID-KGE24-07-0008 -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Zud_GID-KGE24-07-0008">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Action_kind_GID-120018"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_GLIDE_number_GID-KGE24-07-0017"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_end_GID-73583"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_evidence_GID-31284"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_name_GID-2"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_start_date_GID-KGE24-07-0029"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <GID>KGE24-07-0008</GID>
+        <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+        <rdfs:comment xml:lang="en">A harsh winter or spring in Mongolia in which snow, ice, cold or lack of water and pasture keep livestock from feeding, so that many animals die</rdfs:comment>
+        <rdfs:label xml:lang="en">zud</rdfs:label>
+        <rdfs:label xml:lang="mn">зуд</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/Event"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

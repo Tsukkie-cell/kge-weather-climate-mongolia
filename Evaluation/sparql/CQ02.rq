@@ -1,0 +1,17 @@
+# CQ2: What was the average January temperature at Tsetserleg station in each of the last 10 years?
+# Answer in Phases 2-4 (from the files): 10/10 years; 2025: -11.0, 2024: -13.7, 2023: -13.5, 2022: -13.4, 2021: -14.1, 2020: -13.2, 2019: -14.2, 2018: -19.0, 2017: -14.1, 2016: -18.1
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Monthly mean air temperature (TAVG_M) of January, 2016-2025 (decision D5 of Phase 2).
+SELECT ?year ?value WHERE {
+  ?station a et:WeatherStation_GID-45443 ;
+           et:has_name_GID-2 "Tsetserleg" ;
+           et:has_record_GID-97397 ?obs .
+  ?variable et:has_identifier_GID-38423 "TAVG_M" ;
+            et:has_measure_GID-95789 ?obs .
+  ?obs et:has_date_GID-73018 ?date ;
+       et:has_value_GID-31440 ?value .
+  BIND (YEAR(?date) AS ?year)
+  FILTER (MONTH(?date) = 1 && ?year >= 2016 && ?year <= 2025)
+}
+ORDER BY DESC(?year)

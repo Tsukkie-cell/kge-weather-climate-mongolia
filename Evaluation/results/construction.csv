@@ -1,0 +1,9 @@
+step,entity_type,case,new_entities,links_to_the_KG,new_links,new_entities_linked,entities_in_KG,entities_linked_to_another_type,share_linked
+1,AdministrativeUnit,first file,361,-,0,0,361,0,0.0000
+2,WeatherStation,2.1 linked,49,has_include,44,44,410,88,0.2146
+3,WeatherVariable,2.2 not linked,11,-,0,0,421,88,0.2090
+4,WeatherObservation,2.1 linked,1518757,"has_measure, has_record",3037514,1518757,1519178,1518861,0.9998
+5,ClimateNormal,2.1 linked,1267,"has_average, has_normals",2534,1267,1520445,1520128,0.9998
+6,LivestockStatistic,2.1 linked,3850,has_report,3850,3850,1524295,1524000,0.9998
+7,Zud,2.2 not linked,11,-,0,0,1524306,1524000,0.9998
+8,ZudImpact,2.1 linked,152,"has_cause, has_suffer",304,152,1524458,1524163,0.9998

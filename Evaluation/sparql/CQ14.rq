@@ -1,0 +1,14 @@
+# CQ14: How many livestock did Mongolia lose in total in 2010 and in 2024?
+# Answer in Phases 2-4 (from the files): 2010: 10,320,500; 2024: 9,364,100 adult animals
+PREFIX et:  <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Every statistic is reported by an aimag or the capital, so their sum is the national total.
+# = and || instead of IN: GraphDB 12 matches IN (2010, 2024) by term, and the years are xsd:int.
+SELECT ?year (SUM(?lost) AS ?total) WHERE {
+  ?stat a et:LivestockStatistic_GID-KGE24-07-0007 ;
+        et:has_calendar_year_GID-73242 ?year ;
+        et:has_loss_of_adult_animals_GID-KGE24-07-0015 ?lost .
+  FILTER (?year = 2010 || ?year = 2024)
+}
+GROUP BY ?year
+ORDER BY ?year

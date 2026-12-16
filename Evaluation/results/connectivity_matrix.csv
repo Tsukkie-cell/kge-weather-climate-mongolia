@@ -1,0 +1,9 @@
+X \ Y,AdministrativeUnit,WeatherStation,WeatherVariable,WeatherObservation,ClimateNormal,LivestockStatistic,Zud,ZudImpact
+AdministrativeUnit,#2483 *339,44,0,0,0,3850,0,152
+WeatherStation,0,#191,0,1518757,1267,0,0,0
+WeatherVariable,0,0,#44,1518757,1267,0,0,0
+WeatherObservation,0,0,0,#4556271,0,0,0,0
+ClimateNormal,0,0,0,0,#4514,0,0,0
+LivestockStatistic,0,0,0,0,0,#19249,0,0
+Zud,0,0,0,0,0,0,#59,152
+ZudImpact,0,0,0,0,0,0,0,#456
