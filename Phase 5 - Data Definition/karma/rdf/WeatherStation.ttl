@@ -1,0 +1,377 @@
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8540> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044212> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044212> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ulaangom" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044212> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ulaan-Gom" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044212> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044212> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "49.8"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044212> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "92.08"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8540> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044212> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MG000044212" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8440> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044218> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044218> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "48.017"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044218> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MG000044218" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044218> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Hovd" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044218> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khovd" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044218> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "91.567"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044218> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8440> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044231> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Muren" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6701> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044231> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MG000044231" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044231> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "49.633"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044231> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Murun" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6701> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044231> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044231> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "100.167"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044231> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044239> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "48.8"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6301> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044239> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044239> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044239> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bulgan" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6301> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044239> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MG000044239" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044239> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "103.55"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044259> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2101> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2101> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044259> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044259> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Choibalsan" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044259> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MG000044259" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044259> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "48.083"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044259> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "114.55"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8101> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044272> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Uliastai" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044272> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "96.85"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044272> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8101> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044272> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044272> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MG000044272" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044272> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "47.75"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044288> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044288> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MG000044288" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6201> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044288> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6201> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044288> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Arvaiheer" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044288> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "102.783"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044288> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "46.267"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044288> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Arvaikheer" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2237> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2237> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044317> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044317> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "115.367"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044317> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044317> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Erdenetsagaan" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044317> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "45.9"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044317> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MG000044317" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044341> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Mandalgovi" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044341> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "106.283"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044341> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "45.767"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4801> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044341> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044341> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MG000044341" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044341> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Mandalgobi" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4801> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044341> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044373> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "104.417"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4601> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044373> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044373> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MG000044373" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044373> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Dalanzadgad" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044373> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "43.583"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4601> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MG000044373> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044203> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044203" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044203> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044203> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Rinchinlhumbe" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044203> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "51.117"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6728> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044203> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6728> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044203> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "99.667"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6704> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044207> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Hatgal" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6704> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044207> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044207> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "50.433"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044207> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044207> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khatgal" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044207> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044207" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044207> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "100.15"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044213> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "94.4"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044213> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044213" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044213> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Baruunturuun" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8504> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044213> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8504> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044213> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044213> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "49.65"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8328> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8328> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044214> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044214> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044214" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044214> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "89.933"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044214> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ulgii" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044214> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "48.933"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044214> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044214> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ulgi" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8531> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044215> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044215> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044215> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Omno-Gobi" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044215> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "49.017"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8531> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044215> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044215" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044215> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "91.717"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044225> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Tosontsengel" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044225> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044225> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "48.733"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044225> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "98.2"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8140> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044225> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044225> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044225" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8140> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044230> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044230> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "102"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6731> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044230> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Tarialan" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044230> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "49.567"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044230> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044230" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6731> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044230> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6346> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044232> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Hutag" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6346> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044232> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044232> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "49.383"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044232> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044232> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "102.7"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044232> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044232" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6555> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044237> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044237> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "101.383"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044237> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044237> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Erdenemandal" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044237> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044237" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6555> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044237> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "48.533"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044241> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "106.067"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4310> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044241> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Baruunkharaa" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044241> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044241" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044241> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Baruunharaa" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044241> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "48.917"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044241> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4310> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044241> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044256> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044256> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044256" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2119> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044256> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044256> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "114.4"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044256> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Dashbalbar" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2119> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044256> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "49.55"^^<http://www.w3.org/2001/XMLSchema#float> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044265> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "46.117"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044265> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "91.467"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044265> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044265" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8407> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044265> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044265> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Baitag" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044265> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8407> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044275> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "46.833"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044275> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044275" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6407> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044275> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6407> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044275> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bayanbulag" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044275> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "98.083"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044275> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044277> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "96.25"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044277> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "46.4"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8201> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044277> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044277> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Altai" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044277> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044277> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044277" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN8201> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6507> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044282> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044282> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "47.45"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044282> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "101.467"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6507> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044282> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044282> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Tsetserleg" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044282> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044282" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044284> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044284> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044284" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044284> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "100.133"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044284> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Galuut" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6434> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044284> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044284> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "46.7"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6434> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6255> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044285> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6255> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044285> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044285" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044285> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "46.9"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044285> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "102.767"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044285> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044285> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Hujirt" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6449> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044287> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6449> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044287> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044287> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bayanhongor" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044287> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "46.133"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044287> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "100.683"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044287> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bayankhongor" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044287> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044287" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN1122> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044292> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "47.843"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN1122> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044292> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044292> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Chinggis Khaan Intl" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044292> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044292" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044292> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "106.767"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044292> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4116> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044294> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044294" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044294> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "47.3"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044294> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044294> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "107.483"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4116> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044294> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044294> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Maanti" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044298> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "108.217"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044298> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Choir" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044298> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "46.45"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044298> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044298" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4201> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044298> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044298> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4201> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044302> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "112.117"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044302> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "47.783"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2316> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044302> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2316> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044302> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044302" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044302> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044302> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bayan-Ovoo" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2301> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044304> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Undurkhaan" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044304> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "47.317"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044304> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044304" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044304> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "110.633"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2301> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044304> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044304> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044304> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Underkhaan" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2201> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044305> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "46.683"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044305> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "113.283"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044305> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Baruun-Urt" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2201> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044305> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044305> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044305> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044305" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044313> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044313> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khalkh-Gol" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044313> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044313" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044313> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "47.617"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044313> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "118.617"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2128> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044313> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2128> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044314> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044314" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044314> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2122> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044314> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044314> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "47.167"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044314> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Matad" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044314> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "115.633"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2122> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4834> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044336> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044336> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044336" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044336> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044336> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Saikhan-Ovoo" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044336> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "103.9"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044336> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "45.45"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4834> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044347> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044347> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044347" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044347> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "105.317"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044347> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Tsogt-Ovoo" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4640> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044347> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044347> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "44.417"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4640> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044352> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "112.367"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044352> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "45.733"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2207> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044352> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Bayandelger" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN2207> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044352> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044352> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044352> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044352" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4401> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044354> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "44.9"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044354> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Sainshand" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044354> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "110.117"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044354> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044354" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044354> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4401> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044354> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044358> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "MGM00044358" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044358> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044358> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Zamiin-Uud" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4416> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044358> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044358> <http://knowdive.disi.unitn.it/etype#has_latitude_GID-45423> "43.733"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044358> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Zamyn-Uud" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MGM00044358> <http://knowdive.disi.unitn.it/etype#has_longitude_GID-45429> "111.9"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4416> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-DARKHAN> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "NSO-DARKHAN" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-DARKHAN> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Darkhan" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-DARKHAN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ERDENET> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Erdenet" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ERDENET> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ERDENET> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "NSO-ERDENET" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-KHANBOGD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4631> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-KHANBOGD> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Khanbogd" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4631> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-KHANBOGD> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-KHANBOGD> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "NSO-KHANBOGD" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6252> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-KHARKHORIN> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Kharkhorin" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-KHARKHORIN> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "NSO-KHARKHORIN" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN6252> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-KHARKHORIN> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-KHARKHORIN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-SUKHBAATAR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-SUKHBAATAR> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Sukhbaatar" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-SUKHBAATAR> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "NSO-SUKHBAATAR" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ULAANBAATAR> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Ulaanbaatar" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ULAANBAATAR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ULAANBAATAR> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "NSO-ULAANBAATAR" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ZUUNKHARAA> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "NSO-ZUUNKHARAA" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ZUUNKHARAA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ZUUNKHARAA> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Zuunkharaa" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ZUUNMOD> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "NSO-ZUUNMOD" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ZUUNMOD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherStation_GID-45443> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4101> <http://knowdive.disi.unitn.it/etype#has_include_GID-105576> <http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ZUUNMOD> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/NSO-ZUUNMOD> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Zuunmod" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/MN4101> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#AdministrativeUnit_GID-45009> .
+

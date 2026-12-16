@@ -1,0 +1,66 @@
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_D> <http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010> "day" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_D> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Daily precipitation" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_D> <http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359> "mm" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_D> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_D> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "PRCP_D" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_M> <http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010> "month" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_M> <http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359> "mm" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_M> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Monthly total precipitation" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_M> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "PRCP_M" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_Y> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "PRCP_Y" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_Y> <http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359> "mm" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_Y> <http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010> "year" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_Y> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/PRCP_Y> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Yearly total precipitation" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/SNOWSTORM_DAYS_M> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Number of snowstorm days in the month" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/SNOWSTORM_DAYS_M> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "SNOWSTORM_DAYS_M" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/SNOWSTORM_DAYS_M> <http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359> "days" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/SNOWSTORM_DAYS_M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/SNOWSTORM_DAYS_M> <http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010> "month" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_D> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Daily mean air temperature" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_D> <http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359> "degC" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_D> <http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010> "day" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_D> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "TAVG_D" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_D> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027> .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_M> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "TAVG_M" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_M> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Monthly mean air temperature" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_M> <http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359> "degC" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_M> <http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010> "month" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_Y> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "TAVG_Y" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_Y> <http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359> "degC" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_Y> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_Y> <http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010> "year" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TAVG_Y> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Yearly mean air temperature" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMAX_D> <http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359> "degC" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMAX_D> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Daily maximum air temperature" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMAX_D> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMAX_D> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "TMAX_D" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMAX_D> <http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010> "day" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMAX_M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMAX_M> <http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010> "month" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMAX_M> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "TMAX_M" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMAX_M> <http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359> "degC" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMAX_M> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Monthly mean of daily maximum temperature" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMIN_D> <http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359> "degC" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMIN_D> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMIN_D> <http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010> "day" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMIN_D> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Daily minimum air temperature" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMIN_D> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "TMIN_D" .
+
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMIN_M> <http://knowdive.disi.unitn.it/etype#has_time_granularity_GID-KGE24-07-0010> "month" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMIN_M> <http://knowdive.disi.unitn.it/etype#has_unit_of_measurement_GID-64359> "degC" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMIN_M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#WeatherVariable_GID-KGE24-07-0027> .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMIN_M> <http://knowdive.disi.unitn.it/etype#has_identifier_GID-38423> "TMIN_M" .
+<http://knowdive.disi.unitn.it/entity/weather-climate-mongolia/TMIN_M> <http://knowdive.disi.unitn.it/etype#has_name_GID-2> "Monthly mean of daily minimum temperature" .
+
